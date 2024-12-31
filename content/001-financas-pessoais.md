@@ -4,6 +4,8 @@ title: Importância das Finanças Pessoais
 
 # O Guia Completo das Tuas Finanças Pessoais
 
+**Disclaimer:** O conteúdo apresentado neste material tem fins informativos e educativos apenas. Não oferecemos consultoria financeira, de investimento ou qualquer outro tipo de aconselhamento profissional. As decisões financeiras devem ser tomadas com base nas tuas próprias pesquisas ou com o auxílio de um profissional qualificado. Não nos responsabilizamos por quaisquer perdas financeiras que possam ocorrer como resultado da aplicação das informações aqui fornecidas.
+
 <!-- {#id-cover-001 .image-container}
 ![Ibis Next Cover Image](../assets/images/ibis-next-cover.png) -->
 

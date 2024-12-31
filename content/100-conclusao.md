@@ -11,13 +11,9 @@ Lembra-te que a **educação financeira** é um processo contínuo. As coisas v�
 Aqui ficam alguns pontos principais para te lembrares:
 
 - **Começa cedo**: Quanto mais cedo começas a aprender sobre finanças e a investir, mais poderás aproveitar o **efeito dos juros compostos** e o **crescimento do teu património** ao longo do tempo.
-
 - **Define objetivos claros**: Saber o que queres alcançar vai ajudar-te a escolher as melhores opções de investimento e a tomar decisões mais focadas.
-
 - **Atenção aos custos**: A gestão dos custos é fundamental. **Evita dívidas desnecessárias** e tenta **controlar os teus gastos** para que possas poupar e investir.
-
 - **Diversifica**: Não ponhas todos os teus ovos na mesma cesta! Diversificar o teu portfólio vai ajudar a reduzir o risco e a aumentar as oportunidades de ganhos.
-
 - **Continua a aprender**: O mundo financeiro está sempre a mudar. A pesquisa e a aprendizagem contínua são essenciais para te manteres no caminho certo.
 
 Agora que tens o conhecimento básico, a verdadeira aventura começa quando começas a aplicar o que aprendeste. Não tenhas medo de errar, mas também não te esqueças de ser **responsável** nas tuas escolhas. **O sucesso financeiro não acontece da noite para o dia**, mas com **dedicação, paciência e inteligência financeira**, tu vais dar os passos certos em direção à tua independência financeira.
