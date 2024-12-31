@@ -16,13 +16,11 @@ Existem dois tipos de mercados onde as ações são compradas e vendidas: o **me
 
    :::tip[Dica]  
    No mercado primário, o dinheiro vai diretamente para a empresa, ajudando-a a crescer.  
-   :::
 
 2. **Mercado Secundário**: Após a empresa vender as suas ações no mercado primário, elas começam a ser compradas e vendidas entre investidores no mercado secundário. É aqui que todos nós, investidores, compramos e vendemos ações.
 
    :::tip[Dica]  
    O mercado secundário é onde ocorrem as transações mais frequentes. **Bolsas de valores** como a **Euronext** ou a **Wall Street** são exemplos de locais onde isso acontece.  
-   :::
 
 #### Entender a volatilidade
 
