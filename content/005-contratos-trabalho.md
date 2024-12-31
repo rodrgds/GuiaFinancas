@@ -76,7 +76,7 @@ Um recibo de vencimento detalha o que ganhas (bruto) e o que recebes efetivament
 2. **Segurança Social:**
    - 11% do salário bruto é descontado para garantir proteção social (reforma, subsídios de desemprego, baixa médica, etc.).
 
-:::example[Exemplo Prático]
+:::note[Exemplo Prático]
 Se o teu salário bruto for 1.000€, poderás ter os seguintes descontos:
 - IRS: 7% (70€)
 - Segurança Social: 11% (110€)
