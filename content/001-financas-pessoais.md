@@ -42,7 +42,7 @@ Antes de começares a gerir o teu dinheiro, deves definir objetivos financeiros 
 
 #### Exemplos de objetivos a longo prazo (mais de 5 anos):
 - Comprar uma casa;
-- Aposentadoria confortável;
+- Reforma confortável;
 - Criar fontes de rendimento passivo (investimentos, negócios, etc.).
 
 #### Como definir objetivos SMART
