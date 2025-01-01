@@ -83,12 +83,6 @@ Embora o sistema público de saúde em Portugal seja uma alternativa válida, po
 Lê sempre as letras pequenas! Certifica-te de que entendes os limites de cobertura e os períodos de carência.
 :::
 
----
-
-### Conclusão
-
-Os seguros são essenciais para a nossa proteção e segurança financeira, garantindo que estamos preparados para imprevistos. Desde seguros obrigatórios, como o seguro automóvel, até os facultativos, como seguros de vida e saúde, cada tipo de seguro oferece uma forma de proteger o que mais valorizamos na vida.
-
 :::note[Nota Final]
 Lembra-te: **os seguros não são um luxo, mas uma necessidade** para garantir que o teu futuro e os teus bens estão protegidos.
 :::

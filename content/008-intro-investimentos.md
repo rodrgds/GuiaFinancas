@@ -10,6 +10,8 @@ Manter o teu dinheiro parado num **mealheiro** não vai ajudar a melhorar a tua 
 
 Por exemplo: Se investires 50 euros numa ação que valorize 10% durante um ano, terás 55 euros. No entanto, se deixares o dinheiro parado, ele vai perder valor. Os 50 euros ainda serão 50, mas com o passar do tempo, o que antes podias comprar com eles vai ficando mais caro devido à inflação.
 
+![Investir Dinheiro](../assets/images/investir-dinheiro.jpg)
+
 Por isso, é **fundamental** procurar formas de fazer o teu dinheiro crescer. Investir é uma maneira de proteger o teu poder de compra e aumentar o teu património ao longo do tempo. Para isso, deves procurar ativos que aumentem de valor mais rapidamente do que a inflação.
 
 Uma das maiores **mentiras** sobre investimentos é que só os ricos podem investir. Qualquer pessoa pode começar a investir, não importa o montante. O segredo está em começar cedo. Se começares jovem, podes aproveitar uma ferramenta poderosa: os **juros compostos**.
@@ -21,14 +23,16 @@ Os **juros compostos** são os juros que ganhas sobre o valor principal, incluin
 Imagina que colocas 100 euros num investimento que paga 10% de juros anuais. No final do primeiro ano, terás 110 euros. No segundo ano, os 10% vão incidir sobre os **110 euros** e não apenas sobre os 100 euros iniciais, o que significa que vais ganhar ainda mais juros.
 
 :::tip[Dica]
-Os juros compostos são uma das razões pelas quais é importante começar a investir cedo. Quanto mais cedo começares, maior será o impacto dos juros compostos ao longo do tempo.
+Os **juros compostos** são uma das razões pelas quais é importante começar a investir cedo. Quanto mais cedo começares, maior será o impacto dos juros compostos ao longo do tempo.
 :::
 
 ### Como calcular os Juros Compostos?
 
 Os juros compostos podem ser calculados usando a fórmula:
 
-**A = P(1 + r/n)^(nt)**
+```
+A = P(1 + r/n)^(nt)
+```
 
 Onde:
 - **A** é o valor futuro (quanto terás no final do investimento),
@@ -60,7 +64,6 @@ Podes usar uma calculadora online de juros compostos para facilitar esses cálcu
 Muita gente confunde **poupar** e **investir**, mas são conceitos diferentes. Vejamos as diferenças:
 
 - **Poupar** significa guardar dinheiro, normalmente em contas bancárias ou em casa, sem que esse dinheiro cresça de forma significativa. A poupança é segura, mas não vai gerar grandes retornos.
-  
 - **Investir** envolve colocar o teu dinheiro em ativos que têm o potencial de aumentar de valor com o tempo, como ações, imóveis ou até criptomoedas. No entanto, investir envolve **risco**, já que o valor do investimento pode subir ou descer.
 
 :::note[Nota Importante]
@@ -72,11 +75,8 @@ Enquanto poupar é essencial para garantir segurança financeira imediata, inves
 Antes de começar a investir, é importante compreender alguns princípios essenciais que te ajudarão a tomar decisões mais informadas:
 
 1. **Diversificação**: Não coloques todo o teu dinheiro num único investimento. Espalha-o por diferentes tipos de ativos (ações, obrigações, imóveis, etc.). Se um investimento não correr bem, os outros podem ajudar a equilibrar as perdas.
-  
 2. **Paciência**: Os investimentos não são uma maneira rápida de enriquecer. Precisam de tempo para crescer, por isso, é importante ter paciência e **não vender impulsivamente** quando o mercado estiver instável.
-  
 3. **Estudo e pesquisa**: Antes de investir em qualquer coisa, é fundamental aprender sobre os diferentes tipos de investimentos e como funcionam. Consulta fontes confiáveis e, se possível, conversa com especialistas.
-
 4. **Risco e recompensa**: Todo investimento envolve risco. Normalmente, quanto maior o risco, maior a possibilidade de recompensa (ou perda). Por isso, é importante perceber o teu **perfil de investidor**: preferes correr riscos ou preferes opções mais seguras?
 
 ### Entender risco e recompensa
@@ -84,14 +84,11 @@ Antes de começar a investir, é importante compreender alguns princípios essen
 O conceito de **risco e recompensa** é essencial para qualquer tipo de investimento. O risco refere-se à possibilidade de perderes dinheiro, enquanto a recompensa está relacionada ao potencial de ganhar mais do que o que investiste inicialmente.
 
 - **Investimentos de baixo risco** (como poupanças ou obrigações do governo) oferecem uma recompensa mais estável, mas com um crescimento mais lento.
-  
 - **Investimentos de alto risco** (como ações ou criptomoedas) podem ter grandes recompensas, mas também podem resultar em grandes perdas.
 
 :::tip[Dica]
 Antes de começares a investir, avalia o teu perfil de risco. Se és jovem, podes estar mais disposto a correr riscos para obter um maior retorno no futuro. Se já tens responsabilidades financeiras, pode ser mais prudente optar por investimentos mais seguros.
 :::
-
-### Conclusão
 
 Investir é uma maneira de proteger o teu dinheiro da inflação e de aumentar o teu património ao longo do tempo. Se começares cedo, os **juros compostos** vão ajudar-te a crescer o teu dinheiro de forma significativa. Lembra-te de que a chave para o sucesso no investimento está na **diversificação**, paciência e uma boa educação financeira.
 

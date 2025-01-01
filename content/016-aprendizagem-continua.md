@@ -36,10 +36,6 @@ Investir sem fazer a devida pesquisa pode ser um erro caro. A pesquisa é fundam
 Quando fizeres a tua pesquisa, procura sempre fontes **confiáveis** e **bem estabelecidas**, como sites de corretoras regulamentadas ou blogs de especialistas em finanças.
 :::
 
-### Conclusão
-
-A **aprendizagem contínua** e a **pesquisa constante** são essenciais para teres sucesso nas finanças pessoais e nos investimentos. O mercado está sempre a mudar, e sem manteres-te atualizado, poderás perder oportunidades ou cometer erros financeiros. Investir tempo em aprender e pesquisar vai garantir que tomes as melhores decisões para o teu futuro financeiro.
-
 :::tip[Dica]
 Lembra-te, a **educação financeira** nunca acaba. A cada nova informação que aprendes, estás a dar mais um passo em direção ao teu **sucesso financeiro**!
 :::

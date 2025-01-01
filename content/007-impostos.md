@@ -14,7 +14,7 @@ Pagar impostos pode parecer uma obrigação desagradável, mas são eles que aju
 Controla as tuas finanças e lembra-te: **tu mandas no dinheiro, não o contrário!**
 :::
 
-### IRS Jovem: Redução fiscal para jovens trabalhadores
+### IRS Jovem
 
 Se tens até **26 anos** e começaste a trabalhar recentemente, o **IRS Jovem** pode ajudar-te a pagar menos imposto nos primeiros anos da tua carreira. Este benefício fiscal foi criado para aliviar os jovens trabalhadores, permitindo-lhes começar a vida profissional com mais margem financeira.
 
@@ -90,12 +90,6 @@ Se estás a poupar ou a investir, há formas de pagares menos imposto. Aqui est�
 :::tip[Dica]
 Consulta um especialista financeiro para escolheres a melhor estratégia de poupança e maximizares os benefícios fiscais.
 :::
-
----
-
-### Conclusão
-
-Os impostos e a Segurança Social são parte inevitável da vida financeira, mas isso não significa que tens de pagar mais do que o necessário. Aproveita os **benefícios fiscais** e **subsídios disponíveis** para aliviares as tuas despesas e planeares um futuro mais estável. Com um pouco de organização, podes transformar estas obrigações em oportunidades para crescer financeiramente.
 
 :::note[Nota Final]
 Informa-te, organiza-te e planeia. Um pouco de esforço agora pode poupar-te muito dinheiro no futuro.

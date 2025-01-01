@@ -78,16 +78,6 @@ Se perderes o emprego, podes aceder ao **subsídio de desemprego**, desde que te
 Para teres direito ao subsídio de desemprego, é fundamental garantir que estás inscrito no **centro de emprego** e que cumpriste o tempo mínimo de trabalho.
 :::
 
-### Conclusão
-
-Compreender os **custos de vida** e os **subsídios e apoios** disponíveis é essencial para uma boa gestão financeira, especialmente quando estás a dar os primeiros passos na vida adulta. Em Portugal, tens várias opções que podem aliviar os custos com **renda de casa**, **alimentação**, **transportes públicos**, entre outros.
-
-:::tip[Dica Final]
+:::note[Nota Final]
 Aproveita todos os **apoios** disponíveis, faz uma boa **gestão dos teus recursos** e não hesites em pedir ajuda quando necessário. Uma boa organização financeira desde o início pode garantir-te uma vida financeira mais estável no futuro.
 :::
-
-### Notas e Dicas:
-
-- **Renda**: Se tens dificuldades em pagar a renda, considera recorrer ao **Porta 65** para ajuda com os custos.
-- **Bolsa de Estudo**: Se és estudante, não deixes de pedir a **bolsa de estudo**, pois ela pode aliviar bastante as tuas despesas.
-- **Desemprego**: Se fores trabalhador jovem, garante que estás inscrito no **centro de emprego** para teres direito ao subsídio de desemprego, se necessário.

@@ -6,7 +6,7 @@ title: Contratos de Trabalho
 
 O contrato de trabalho é um acordo entre o trabalhador e a entidade empregadora que define os direitos e deveres de ambas as partes. Compreender os diferentes tipos de contrato e as suas implicações é essencial para qualquer jovem no início da sua carreira.
 
----
+![Contratos de Trabalho](../assets/images/contratos-trabalho.jpg)
 
 ### Tipos de Contratos
 

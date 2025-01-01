@@ -53,23 +53,12 @@ Se decidires investir em produtos **internacionais** (como ações ou fundos de 
 Para evitar pagar os mesmos impostos duas vezes, muitos países têm **acordos fiscais** que permitem que o imposto pago no país de origem seja descontado ou compensado com o imposto devido em Portugal.
 
 1. **Acordos fiscais**: Se investires em ações ou fundos de um país com o qual Portugal tenha um acordo fiscal, o imposto pago no país de origem pode ser descontado do imposto que pagas em Portugal.
-
 2. **Impostos sobre ações e dividendos**: Ao investir em ações estrangeiras, verifica se o imposto que pagas no país de origem pode ser deduzido. Por exemplo, se compras ações de uma empresa americana e pagas imposto sobre os dividendos, esse imposto pode ser **reduzido ou eliminado**.
 
 :::tip[Dica]
 Para evitar a dupla tributação, é aconselhável consultar um **consultor fiscal** ou verificar os **acordos fiscais** entre Portugal e o país onde investes. 
 :::
 
-### Conclusão
-
-Compreender as **implicações fiscais** é essencial para uma boa gestão financeira. Seja nas **poupanças**, nos **investimentos** ou em produtos como **PPRs** ou **imobiliário**, os impostos são uma parte fundamental da equação. Saber como funcionam as regras fiscais pode ajudar-te a **optimizar os teus rendimentos** e a pagar menos impostos.
-
 :::note[Nota Importante]
 Consulta sempre um **especialista em impostos** quando tiveres dúvidas sobre como os impostos afetam os teus investimentos, especialmente se investires no estrangeiro. Eles podem ajudar-te a **evitar surpresas** e a garantir que estás a cumprir as regras fiscais de forma eficiente.
 :::
-
-### Notas e Dicas:
-
-- **Impostos sobre investimentos**: Fica atento aos impostos sobre os rendimentos e mais-valias dos teus investimentos. Eles podem ser uma parte significativa do que ganhas.
-- **Acordos fiscais**: Quando investires no estrangeiro, verifica sempre os **acordos fiscais** para evitar a dupla tributação.
-- **Consultoria fiscal**: Se tiveres dúvidas sobre a tua situação fiscal, procura a ajuda de um **consultor fiscal**. Eles são essenciais para optimizar a tua estratégia financeira.

@@ -10,7 +10,7 @@ Hoje em dia, a **tecnologia** desempenha um papel essencial em qualquer tipo de 
 
 As plataformas online são uma excelente maneira de obter **informação atualizada** sobre o mercado e os investimentos. Há várias ferramentas que te ajudam a tomar decisões mais informadas e a analisar **ações**, **ETFs** e outros produtos financeiros.
 
-#### Just ETF
+#### [Just ETF](https://www.justetf.com/en/)
 
 O **Just ETF** é uma plataforma online que te permite pesquisar e comparar **ETFs** (fundos de índice) com base em critérios como **performance**, **custos** e **distribuição de dividendos**. Ideal para quem procura investir de forma diversificada, visto que os ETFs permitem investir em vários ativos de uma vez.
 
@@ -21,9 +21,9 @@ O **Just ETF** é uma plataforma online que te permite pesquisar e comparar **ET
 Se estás a começar, procura ETFs com **custos baixos** e boa **diversificação** para reduzir o risco.  
 :::
 
-#### Simple Wall Street
+#### [Simply Wall Street](https://simplywall.st/)
 
-A **Simple Wall Street** é uma plataforma dedicada à análise de **ações**, fornecendo dados sobre a saúde financeira das empresas, incluindo **lucros**, **endividamento**, **crescimento** e **avaliações**.
+A **Simply Wall Street** é uma plataforma dedicada à análise de **ações**, fornecendo dados sobre a saúde financeira das empresas, incluindo **lucros**, **endividamento**, **crescimento** e **avaliações**.
 
 - Permite consultar análises detalhadas sobre os **fundamentos** das empresas (lucros, margens de lucro, dívida).
 - Oferece **ferramentas visuais** como gráficos e comparações com empresas semelhantes.
@@ -36,7 +36,7 @@ Ideal para quem quer entender melhor a saúde financeira das empresas antes de i
 
 As **corretoras online** são plataformas que permitem comprar e vender ações, **ETFs**, **obrigações** e outros produtos financeiros. Muitas dessas plataformas são fáceis de usar e não cobram **taxas elevadas**.
 
-#### XTB
+#### [XTB](https://www.xtb.com/pt)
 
 A **XTB** é uma corretora popular, oferecendo uma **plataforma intuitiva** para negociar ações, **Forex** e **commodities**. É bem conhecida pela sua **educação financeira**, disponibilizando cursos e webinars para ajudar os investidores iniciantes.
 
@@ -47,7 +47,7 @@ A **XTB** é uma corretora popular, oferecendo uma **plataforma intuitiva** para
 Se és iniciante, aproveita a **conta demo** da XTB para ganhar experiência sem investir dinheiro real.  
 :::
 
-#### Degiro
+#### [Degiro](https://www.degiro.pt/)
 
 A **Degiro** é uma corretora conhecida pelos seus **custos baixos** e pela **simplicidade** da plataforma. Permite investir em **ações**, **ETFs**, **fundos de investimento** e até **obrigações**.
 
@@ -65,22 +65,10 @@ Antes de investir, é fundamental **fazer pesquisa**. O mercado pode ser imprevi
 - **Plataformas como o Just ETF** e a **Simple Wall Street** oferecem informações financeiras detalhadas sobre ações e ETFs.
 - **Corretoras online** como a **XTB**, **Degiro** e **Trading 212** disponibilizam ferramentas para análise do mercado e dos desempenhos das empresas.
 
-:::tip[Dica]  
+:::tip[Dica]
 Usa as plataformas para **acompanhar o mercado** e as **empresas** em que tens interesse. Isso ajudará a **minimizar riscos** e **aumentar as chances de sucesso** nos teus investimentos.  
 :::
 
-### Conclusão
-
-As **ferramentas e recursos digitais** são essenciais para quem quer começar a investir com mais **segurança** e **informação**. Plataformas como o **Just ETF** e a **Simple Wall Street** ajudam-te a analisar o mercado e escolher os melhores investimentos. As **corretoras online** como **XTB**, **Degiro** e **Trading 212** tornam o processo de investir mais acessível, com custos baixos e ferramentas de análise fáceis de usar.
-
-Lembra-te de que a **pesquisa** é a chave para tomar decisões inteligentes e minimizar riscos.
-
-:::tip[Dica Final]  
+:::note[Nota Final]
 A pesquisa constante e a **educação financeira** são essenciais para garantir o sucesso a longo prazo. Aproveita as ferramentas disponíveis e investe de forma consciente!  
 :::
-
-### Notas e Dicas:
-
-- **Pesquisa**: Antes de investir, dedica tempo à pesquisa de **ações**, **ETFs** e outros produtos. As plataformas digitais podem ser tuas grandes aliadas na hora de decidir.
-- **Corretoras**: Se estás a começar, procura corretoras com **taxas baixas** e oferece uma **conta demo** para praticar antes de investir dinheiro real.
-- **Diversificação**: Não invistas todo o teu dinheiro num único ativo. Usa plataformas como o **Just ETF** para **diversificar** e reduzir os riscos.

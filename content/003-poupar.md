@@ -6,6 +6,8 @@ title: Poupar Dinheiro
 
 Poupar dinheiro é uma das **melhores maneiras de garantir um futuro financeiro mais seguro**. Embora possa parecer difícil, especialmente com as tentações de gastar ou a pressão de despesas constantes, a poupança é fundamental para te **protegeres de imprevistos e alcançares os teus objetivos financeiros**. Aqui vais aprender porque é importante poupar e como o fazer de forma prática e eficiente.
 
+![Poupar Dinheiro](../assets/images/poupar-dinheiro.jpg)
+
 ### A importância de poupar
 
 Poupar não é apenas guardar dinheiro para emergências ou objetivos futuros. É também uma maneira de te **protegeres contra a inflação** – o aumento do custo de bens e serviços ao longo do tempo.
@@ -14,7 +16,7 @@ Poupar não é apenas guardar dinheiro para emergências ou objetivos futuros. �
 Se deixares o teu dinheiro parado numa conta sem juros ou fora de investimentos, ele vai perder poder de compra com o tempo.
 
 :::note[Exemplo]
-Se tiveres 100€ hoje e a inflação for de 2% por ano, daqui a um ano, esses 100€ vão valer apenas 98€ em termos reais.
+Se tiveres 100€ hoje e a inflação for de 2% por ano, daqui a um ano, esses 100€ vão valer apenas 98€ em termos reais. Escala este exemplo para um período de 10 ou 20 anos e perceberás o impacto da inflação.
 :::
 
 Poupar também cria uma **rede de segurança para imprevistos**. Pode ser um acidente, uma reparação na casa ou até uma oportunidade que exija um investimento imediato. Ao poupares, ganhas mais liberdade para lidar com a vida sem preocupações financeiras excessivas.
@@ -40,7 +42,7 @@ Mudar para um fornecedor mais barato ou aproveitar promoções pode reduzir sign
 :::
 
 #### Comprar e vender em segunda mão
-Comprar artigos em segunda mão é uma excelente forma de poupar. Plataformas como **OLX**, **Vinted** ou **Facebook Marketplace** permitem encontrar produtos em ótimo estado a preços acessíveis. Também podes vender itens que já não usas para ganhar dinheiro extra.
+Comprar artigos em segunda mão é uma excelente forma de poupar. Plataformas como **[OLX](https://www.olx.pt/)**, **[Vinted](https://www.vinted.pt/)** ou **[Facebook Marketplace](https://pt-pt.facebook.com/marketplace/)** permitem encontrar produtos em ótimo estado a preços acessíveis. Também podes vender itens que já não usas para ganhar dinheiro extra.
 
 #### Comparar preços por unidade no supermercado
 Ao fazer compras, verifica sempre o **preço por unidade** (litro, quilo, etc.). Muitas vezes, produtos em tamanhos maiores ou marcas menos conhecidas são mais económicos.

@@ -50,17 +50,8 @@ Ao escolher uma corretora, deves considerar:
 Começa com corretoras que oferecem **taxas baixas** e plataformas simples de usar, especialmente se estás a dar os primeiros passos no mundo dos investimentos.  
 :::
 
-### Conclusão
-
 O mercado de ações oferece várias oportunidades para crescer o teu dinheiro, mas também envolve riscos. A chave é aprender sobre os mercados, entender a **volatilidade** e escolher a corretora certa para investir.
 
-:::tip[Dica]  
+:::note[Não te esqueças]  
 Investir em ações requer paciência e **disciplina**. As flutuações diárias fazem parte do processo, por isso, não te deixes influenciar por elas. A estratégia a longo prazo e a diversificação são essenciais para o sucesso.  
 :::
-
-### Notas e Dicas:
-
-- **Mercado Primário**: A empresa recebe o dinheiro diretamente na venda das suas ações.
-- **Mercado Secundário**: As ações são compradas e vendidas entre investidores, sem envolver a empresa.
-- **Volatilidade**: A volatilidade pode ser uma grande oportunidade ou um grande risco. Avalia sempre os **riscos** antes de investir.
-- **Corretoras**: Escolher uma boa corretora é fundamental para o sucesso a longo prazo. Compara as taxas e os serviços oferecidos.

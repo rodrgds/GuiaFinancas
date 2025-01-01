@@ -4,7 +4,9 @@ title: Orçamentação e Gestão de Dinheiro
 
 ## Orçamentação e Gestão de Dinheiro
 
-Agora que já conheces a importância da literacia financeira e como definir os teus objetivos, é hora de aprender a controlar o teu dinheiro. A **orçamentação** é uma das ferramentas mais poderosas para gerires as tuas finanças pessoais. Com um bom orçamento, consegues saber exatamente quanto dinheiro tens, para onde ele vai e como te preparar para o inesperado.
+Agora que já conheces a importância da literacia financeira e como definir os teus objetivos, é hora de aprender a controlar o teu dinheiro. A **orçamentação**{style="color: red"} é uma das ferramentas mais poderosas para gerires as tuas finanças pessoais. Com um bom orçamento, consegues saber exatamente quanto dinheiro tens, para onde ele vai e como te preparar para o inesperado.
+
+![Orçamentação e Gestão de Dinheiro](../assets/images/orcamentacao-gestao-dinheiro.jpg)
 
 ### Criar um orçamento pessoal
 

@@ -51,16 +51,3 @@ Nunca partilhes dados financeiros por telefone ou email a não ser que tenhas a 
 :::
 
 - **Desconfia de links e anexos não solicitados**: Se receberes uma mensagem ou email de uma empresa que não conheces, **não cliques** em links ou descarregues anexos. Muitos esquemas fraudulentos utilizam estas táticas para roubar dados pessoais.
-
-### Conclusão
-
-As fraudes financeiras são uma realidade, mas, com a **pesquisa** e a **precaução** adequadas, podes proteger-te e evitar perdas significativas. Lembra-te de verificar sempre se as **instituições financeiras** com as quais estás a lidar estão devidamente **regulamentadas**, e desconfia de promessas de **lucros rápidos e elevados**. A chave é tomar decisões informadas e agir com cautela.
-
-:::tip[Dica]
-Faz sempre a tua pesquisa sobre as plataformas e as instituições financeiras com as quais interages. Isso pode ser decisivo para evitar fraudes.
-:::
-
-### Dicas de Proteção:
-
-- **Nunca partilhes dados bancários** ou de pagamento por meios inseguros.
-- **Usa autenticação em dois fatores** para proteger as tuas contas online.
