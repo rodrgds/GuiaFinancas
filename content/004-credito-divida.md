@@ -33,6 +33,7 @@ Antes de contraires qualquer crédito, há alguns aspetos que deves avaliar com 
 #### Taxa de Juro (TAN e TAEG)
 - **TAN (Taxa Anual Nominal):** Indica o custo do crédito em termos de juros.
 - **TAEG (Taxa Anual de Encargos Efetiva Global):** Inclui juros, comissões e outros custos. É o indicador mais importante porque reflete o **custo total do empréstimo**.
+- **MTIC (Montante Total Imputado ao Consumidor):** O valor total que vais pagar pelo crédito, incluindo juros e custos adicionais.
 
 Compara sempre a **TAEG** entre diferentes propostas para garantires a melhor opção.
 

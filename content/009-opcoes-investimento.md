@@ -90,7 +90,7 @@ Exemplos de plataformas incluem:
 Procura sempre plataformas com **baixas taxas de gestão** e **boa reputação** no mercado. Não te deixes atrair apenas pelas promessas de grandes retornos.
 :::
 
-### Conclusão
+---
 
 Escolher as **opções de investimento** certas depende do teu perfil de risco, objetivos financeiros e do tempo que estás disposto a esperar para obter os teus retornos. Lembra-te que **diversificar** os teus investimentos e começar cedo são as chaves para o sucesso no mundo dos investimentos.
 

@@ -1,122 +1,119 @@
 ---
-title: Contratos de Trabalho
+title: Contratos de Trabalho e Gestão Financeira
 ---
 
 ## Contratos de Trabalho
 
-O contrato de trabalho é um acordo entre o trabalhador e a entidade empregadora que define os direitos e deveres de ambas as partes. Compreender os diferentes tipos de contrato e as suas implicações é essencial para qualquer jovem no início da sua carreira.
+O contrato de trabalho é um acordo formal entre o trabalhador e a entidade empregadora que regula os direitos e deveres de ambas as partes. Conhecer as suas características, benefícios e implicações é fundamental para garantir segurança e estabilidade no emprego.
 
 ![Contratos de Trabalho](../assets/images/contratos-trabalho.jpg)
 
-### Tipos de Contratos
+---
 
-Existem vários tipos de contratos de trabalho, cada um com características específicas. Aqui estão os mais comuns:
+### Tipos de Contrato de Trabalho
 
-#### Contrato Efetivo
-- Também conhecido como contrato sem termo.
-- **Não tem data de fim definida**, o que oferece maior estabilidade ao trabalhador.
-- O trabalhador tem acesso a todos os direitos laborais, como férias, subsídios e proteção no caso de despedimento.
+Existem vários tipos de contrato, cada um adequado a contextos específicos. Abaixo estão descritos os mais comuns:
+
+#### Contrato Sem Termo (Efetivo)
+- **Não tem data de fim definida.**
+- Oferece maior estabilidade ao trabalhador.
+- O trabalhador faz parte do quadro permanente da empresa.
+- Confere acesso a todos os direitos laborais, como subsídios e proteção em caso de despedimento.
 
 #### Contrato a Termo Certo
-- Tem uma duração específica, definida no contrato.
-- **Renovações:** Pode ser renovado até três vezes, mas não pode exceder 3 anos no total (salvo exceções previstas na lei).
-- **Ideal para:** Trabalhos temporários ou quando a empresa necessita de reforço durante períodos específicos.
+- **Duração definida**, geralmente entre 6 meses e 2 anos.
+- **Renovável** até três vezes, sem exceder a duração máxima permitida por lei.
+- Ideal para necessidades temporárias da empresa.
 
-#### Contrato a Part-Time
-- O trabalhador presta serviços durante um **número reduzido de horas por semana**, em comparação com o tempo completo.
-- O salário e os benefícios são proporcionais às horas trabalhadas.
+#### Contrato a Termo Incerto
+- **Duração indeterminada**, dependendo da conclusão de um projeto ou tarefa específica.
+- Pode vigorar até um máximo de 4 anos.
+
+#### Contrato Temporário
+- Vínculo estabelecido com uma agência de trabalho temporário, e não diretamente com a empresa onde se presta o serviço.
+- Usado em casos de necessidades pontuais ou sazonais.
+
+#### Contrato a Tempo Parcial (Part-Time)
+- Jornada de trabalho reduzida, inferior às 40 horas semanais.
+- Possibilidade de acumulação com subsídio de desemprego parcial, desde que os rendimentos sejam inferiores ao subsídio.
 
 #### Prestação de Serviços (Recibos Verdes)
-- **Não é um contrato de trabalho!** Aqui, o trabalhador é considerado **autónomo**, não estando sujeito às mesmas condições de um trabalhador por conta de outrem.
-- O prestador de serviços deve pagar os seus próprios descontos (Segurança Social e IRS).
-- **Cuidado:** Este tipo de relação é, por vezes, usado para mascarar situações que deveriam ser contratos de trabalho.
+- Trabalhador independente, sem vínculo laboral direto.
+- Responsável pelos próprios descontos (IRS e Segurança Social).
+- Usado frequentemente por freelancers ou para serviços autónomos.
 
 ---
 
-### Direitos e Deveres do Trabalhador Jovem
+### Recibos Verdes e Atos Isolados
 
-Como trabalhador jovem, tens direitos fundamentais que devem ser respeitados, independentemente do tipo de contrato:
+#### Recibos Verdes
+- Forma regular de obtenção de rendimentos por trabalhadores independentes.
+- **Tipos:** Trabalhos por conta própria ou freelancer.
 
-**Direitos:**
-- Receber o salário acordado, nunca inferior ao salário mínimo nacional.
-- Descanso semanal obrigatório (normalmente ao domingo).
-- Direito a férias: **22 dias úteis por ano.**
-- Direito a subsídios (férias, Natal, refeição, entre outros).
-- Condições de segurança e saúde no trabalho.
+#### Ato Isolado
+- **Emitido esporadicamente, apenas uma vez por ano.**
+- Ideal para situações pontuais.
+- **Como emitir:**
+  1. Aceder ao Portal das Finanças.
+  2. Criar uma fatura ou fatura-recibo.
+  3. Indicar a data do serviço prestado.
+     - Usar fatura-recibo se o pagamento já foi efetuado ou garantido.
 
-**Deveres:**
-- Cumprir o horário de trabalho estabelecido.
-- Respeitar as normas e regulamentos da empresa.
-- Garantir a confidencialidade das informações da empresa.
+#### "Abrir Atividade"
+- Necessário em contratos de prestação de serviços ou previsões de faturação regular.
+- **Como fazer:**
+  - Presencialmente num Serviço de Finanças.
+  - Online, no Portal das Finanças.
+
+---
+
+### Direitos e Deveres do Trabalhador
+
+#### Direitos
+- Salário nunca inferior ao salário mínimo nacional.
+- 22 dias úteis de férias por ano.
+- Subsídios de férias, Natal e refeição.
+- Condições de saúde e segurança no trabalho.
+
+#### Deveres
+- Cumprir o horário de trabalho.
+- Respeitar regulamentos internos.
+- Garantir a confidencialidade da empresa.
 
 ---
 
 ### Salário Mínimo em Portugal
 
-O salário mínimo em Portugal é atualizado anualmente. Em 2024, situa-se nos **820€ (valor bruto)**. Este é o valor mínimo que qualquer trabalhador a tempo inteiro pode receber.
+Em 2024, o salário mínimo nacional é de **820€ (valor bruto)**. É o montante mínimo que qualquer trabalhador a tempo inteiro pode receber.
 
 :::tip[Dica]
-Antes de aceitares um contrato, certifica-te de que o valor do salário bruto está de acordo com as tabelas salariais nacionais. Verifica também se inclui subsídios ou outros benefícios.
+Confirma se o salário bruto acordado inclui benefícios como subsídio de refeição ou outros complementos.
 :::
 
 ---
 
-### Como Interpretar um Recibo de Vencimento
+### Benefícios e Subsídios
 
-Um recibo de vencimento detalha o que ganhas (bruto) e o que recebes efetivamente (líquido), bem como as deduções obrigatórias. Vamos descomplicar:
-
-#### Salário Bruto vs Salário Líquido
-- **Salário Bruto:** O valor total acordado com a entidade empregadora, antes de qualquer dedução.
-- **Salário Líquido:** O valor que recebes na tua conta bancária, depois de descontados impostos e contribuições.
-
-#### Deduções no Recibo
-1. **IRS (Imposto sobre o Rendimento de Pessoas Singulares):**
-   - Percentagem retirada com base no escalão de rendimento.
-   - Varia consoante o estado civil e o número de dependentes.
-2. **Segurança Social:**
-   - 11% do salário bruto é descontado para garantir proteção social (reforma, subsídios de desemprego, baixa médica, etc.).
-
-:::note[Exemplo Prático]
-Se o teu salário bruto for 1.000€, poderás ter os seguintes descontos:
-- IRS: 7% (70€)
-- Segurança Social: 11% (110€)
-**Salário líquido:** 1.000€ - (70€ + 110€) = 820€
-:::
-
----
-
-### Benefícios e Subsídios Associados ao Contrato
-
-Alguns contratos incluem benefícios adicionais, que fazem parte do teu rendimento total. Eis os mais comuns:
-
-- **Subsídio de Refeição:** Um valor diário para cobrir as despesas com alimentação. Se pago em cartão ou vale, pode estar isento de impostos até um limite.
-- **Subsídio de Férias:** Pago antes de tirares férias, normalmente no valor de um mês de salário.
+- **Subsídio de Refeição:** Valor diário para alimentação; isento de impostos até um limite, se pago em cartão.
+- **Subsídio de Férias:** Pago antes das férias; geralmente equivale a um mês de salário.
 - **Subsídio de Natal:** Pago até dezembro, no valor de um mês de salário.
+- **Seguro de Saúde:** Em alguns contratos, especialmente para funções qualificadas.
 
 ---
 
-### O que Fazer ao Receber o Primeiro Salário
+### Devolução de Propinas
 
-O teu primeiro salário é um marco importante na tua vida financeira. Eis algumas sugestões para gerires bem este dinheiro:
+Se reunires certos requisitos, poderás beneficiar da devolução de propinas, um incentivo fiscal:
 
-1. **Cria um orçamento:**
-   - Lista as tuas despesas fixas (alimentação, transporte, etc.).
-   - Define quanto podes poupar ou investir.
-2. **Constitui um fundo de emergência:**
-   - Reserva uma parte do salário para imprevistos (idealmente, 3 a 6 meses de despesas).
-3. **Planeia os teus objetivos:**
-   - Queres tirar a carta? Comprar um computador? Define metas realistas e poupa para as atingir.
-4. **Evita dívidas desnecessárias:**
-   - Não gastes mais do que tens, especialmente em compras parceladas ou créditos.
-
-:::tip[Dica]
-Considera abrir uma conta-poupança para facilitar a gestão e poupança a longo prazo.
-:::
+- **Montante:** Entre 697€ e 1.500€ por ano de licenciatura.
+- **Como solicitar:**
+  - Através do portal ePortugal, até 31 de maio do ano seguinte.
+  - Por transferência bancária ou abatimento no IRS.
 
 ---
 
-Gerir bem o teu contrato de trabalho e o teu salário é essencial para construíres um futuro financeiro estável. Lembra-te de te informar sobre os teus direitos e de analisar cuidadosamente os detalhes do contrato antes de o assinares.
+### Notas Finais
 
-:::note[Nota Final]
-Se tiveres dúvidas sobre o teu contrato, consulta o Código do Trabalho ou contacta um sindicato ou advogado.
-:::
+- Declara sempre todos os rendimentos (**inclusive investimentos**).
+- Atenção a cláusulas de exclusividade nos contratos.
+- Para dúvidas sobre contratos ou questões laborais, consulta o Código do Trabalho, um sindicato ou advogado.
