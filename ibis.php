@@ -9,7 +9,7 @@ return [
     /**
      * The author name.
      */
-    'author' => 'Rodrigo D.',
+    'author' => 'Rodrigo D., David C., Bruno C.',
 
     /**
      * The list of fonts to be used in the different themes.
