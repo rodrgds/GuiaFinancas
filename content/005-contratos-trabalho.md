@@ -6,9 +6,7 @@ title: Contratos de Trabalho e Gestão Financeira
 
 O contrato de trabalho é um acordo formal entre o trabalhador e a entidade empregadora que regula os direitos e deveres de ambas as partes. Conhecer as suas características, benefícios e implicações é fundamental para garantir segurança e estabilidade no emprego.
 
-![Contratos de Trabalho](../assets/images/contratos-trabalho.jpg)
-
----
+![Contratos de Trabalho](../assets/images/contratos-trabalho.jpeg)
 
 ### Tipos de Contrato de Trabalho
 
@@ -98,17 +96,6 @@ Confirma se o salário bruto acordado inclui benefícios como subsídio de refei
 - **Subsídio de Férias:** Pago antes das férias; geralmente equivale a um mês de salário.
 - **Subsídio de Natal:** Pago até dezembro, no valor de um mês de salário.
 - **Seguro de Saúde:** Em alguns contratos, especialmente para funções qualificadas.
-
----
-
-### Devolução de Propinas
-
-Se reunires certos requisitos, poderás beneficiar da devolução de propinas, um incentivo fiscal:
-
-- **Montante:** Entre 697€ e 1.500€ por ano de licenciatura.
-- **Como solicitar:**
-  - Através do portal ePortugal, até 31 de maio do ano seguinte.
-  - Por transferência bancária ou abatimento no IRS.
 
 ---
 

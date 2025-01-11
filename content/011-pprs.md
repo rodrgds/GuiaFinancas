@@ -6,7 +6,7 @@ title: PPRs (Planos Poupança Reforma)
 
 Os **Planos Poupança Reforma** (PPRs) são uma excelente forma de **poupança a longo prazo**, pensados para te ajudar a garantir uma boa reforma no futuro. Estes produtos financeiros permitem-te acumular dinheiro ao longo do tempo para a tua reforma ou outras necessidades futuras.
 
-![PPRs](../assets/images/ppr.jpg)
+![PPRs](../assets/images/ppr.jpeg)
 
 ### Benefícios de um PPR
 
@@ -56,10 +56,6 @@ O levantamento de um PPR deve ser feito com **cuidado**, pois pode ter implicaç
 2. **Em casos de emergência**: Podes levantar o PPR em situações de **emergência**, como **desemprego** prolongado, **doença grave** ou **acidente**. Nesses casos, o levantamento pode ser feito sem penalizações fiscais, mas é importante verificar as condições específicas do plano.
 
 3. **Outros casos**: Alguns PPRs permitem o levantamento para a **compra de casa**, mas isso pode ter implicações fiscais que devem ser avaliadas cuidadosamente.
-
-:::tip[Dica]  
-Evita retirar o dinheiro do PPR antes da reforma, a não ser que seja realmente necessário. Se o fizeres, podes perder as vantagens fiscais e a rentabilidade do investimento.
-:::
 
 :::note[Não te esqueças]  
 Vê o PPR como uma **poupança a longo prazo**. Evita levantamentos antes da reforma, a não ser em casos excepcionais, para garantir as melhores condições fiscais e o crescimento do teu dinheiro.

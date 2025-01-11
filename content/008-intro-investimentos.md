@@ -10,7 +10,7 @@ Manter o teu dinheiro parado num **mealheiro** não vai ajudar a melhorar a tua 
 
 Por exemplo: Se investires 50 euros numa ação que valorize 10% durante um ano, terás 55 euros. No entanto, se deixares o dinheiro parado, ele vai perder valor. Os 50 euros ainda serão 50, mas com o passar do tempo, o que antes podias comprar com eles vai ficando mais caro devido à inflação.
 
-![Investir Dinheiro](../assets/images/investir-dinheiro.jpg)
+![Investir Dinheiro](../assets/images/investir-dinheiro.jpeg)
 
 Por isso, é **fundamental** procurar formas de fazer o teu dinheiro crescer. Investir é uma maneira de proteger o teu poder de compra e aumentar o teu património ao longo do tempo. Para isso, deves procurar ativos que aumentem de valor mais rapidamente do que a inflação.
 

@@ -6,9 +6,7 @@ title: Poupar Dinheiro
 
 Poupar dinheiro é uma das **melhores formas de garantir um futuro financeiro estável e seguro**. Embora possa parecer um desafio com despesas constantes e tentações de consumo, criar o hábito de poupar é essencial para te **protegeres contra imprevistos e alcançares os teus objetivos financeiros**.
 
-![Poupar Dinheiro](../assets/images/poupar-dinheiro.jpg)
-
----
+![Poupar Dinheiro](../assets/images/poupar-dinheiro.jpeg)
 
 ### A Importância de Poupar
 
@@ -27,15 +25,16 @@ Poupar também cria uma **rede de segurança para imprevistos**. Seja um acident
 
 ### Métodos de Poupança
 
-Escolher uma metodologia para gerir as tuas finanças pode ajudar-te a poupar de forma consistente. Eis algumas opções populares:
+Escolher uma metodologia pode ajudar-te a poupar de forma consistente. Eis algumas opções populares:
 
 #### 80/20
 - Reserva 20% do teu rendimento mensal para poupança e vive com os restantes 80%.
 
 #### 50/30/20
-- **50% para necessidades essenciais**: Habitação, alimentação, saúde.
-- **30% para desejos**: Lazer, hobbies, viagens.
-- **20% para poupanças e investimentos**.
+- Já referido no capítulo de [Orçamentação e Gestão de Dinheiro](#orcamentacao-e-gestao-de-dinheiro), divide o teu rendimento em:
+  - **50% para necessidades** (alimentação, habitação, etc.),
+  - **30% para desejos** (lazer, entretenimento),
+  - **20% para poupança e investimentos**.
 
 #### Método JAR (T. Harv Eker)
 Divide o rendimento em diferentes categorias com percentagens atribuídas a cada uma:
@@ -70,7 +69,7 @@ Divide o rendimento em diferentes categorias com percentagens atribuídas a cada
 
 ### Onde Guardar Dinheiro
 
-Existem várias formas de guardar e rentabilizar as poupanças. Cada uma tem vantagens e limitações.
+Existem várias formas de guardar e rentabilizar as poupanças. Cada uma tem vantagens e limitações:
 
 #### Contas Poupança
 - **Características:** Seguras, com rendimentos moderados.
@@ -96,17 +95,6 @@ Poupar com um objetivo concreto torna o processo mais motivador. Define:
 
 ---
 
-### Criar um Fundo de Emergência
-
-Ter um fundo de emergência é crucial para lidar com despesas imprevistas, como reparações ou custos médicos. Recomenda-se guardar o equivalente a:
-- **3 a 6 meses de despesas fixas.**
-
-:::tip[Dica]
-Separa este fundo da tua conta corrente para evitar a tentação de o gastar.
-:::
-
----
-
 ### Pontos Fundamentais da Poupança
 
 Ao escolher onde poupar, considera os seguintes fatores:
@@ -126,6 +114,8 @@ Depois de garantires um fundo de emergência sólido (6 a 12 meses de despesas),
 - Ações.
 - Imobiliário.
 - Outros ativos que gerem rendimentos a longo prazo.
+
+Este livro aborda mais detalhes sobre **[investimentos](#)** e como começar a investir mais adiante.
 
 ---
 

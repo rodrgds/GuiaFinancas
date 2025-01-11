@@ -14,9 +14,6 @@ O **custo de vida** varia conforme a cidade e a tua situação, mas algumas desp
 
 A **renda** é, provavelmente, a maior despesa de quem sai de casa dos pais ou vai viver sozinho. Os preços podem variar bastante de cidade para cidade.
 
-- **Lisboa** e **Porto** apresentam rendas mais altas, especialmente nas zonas centrais.
-- Em cidades mais pequenas ou periféricas, como **Vila Nova de Gaia** ou **Coimbra**, as rendas tendem a ser mais acessíveis.
-
 :::tip[Dica]
 Antes de avançares, pesquisa sobre os preços das rendas na zona onde gostarias de viver. Procurar **quartos** ou partilhar a casa pode ajudar a reduzir os custos.
 :::

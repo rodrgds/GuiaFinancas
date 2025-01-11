@@ -6,7 +6,7 @@ title: Crédito e Dívida
 
 Gerir crédito e dívida é uma das **habilidades mais importantes** para quem quer ter uma vida financeira saudável. Aqui vais aprender sobre os diferentes tipos de crédito, os cuidados essenciais antes de contrair um empréstimo e dicas práticas para tomares decisões conscientes.
 
-![Crédito e Dívida](../assets/images/credito-divida.jpg)
+![Crédito e Dívida](../assets/images/credito-divida.jpeg)
 
 ### Tipos de Crédito
 

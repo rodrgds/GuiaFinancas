@@ -47,7 +47,7 @@ Ao escolher uma corretora, deves considerar:
 - **Serviços adicionais**: Algumas corretoras oferecem **consultoria financeira** ou **investimentos automatizados**, caso prefiras não gerir os teus investimentos sozinho.
 
 :::tip[Dica]  
-Começa com corretoras que oferecem **taxas baixas** e plataformas simples de usar, especialmente se estás a dar os primeiros passos no mundo dos investimentos.  
+Começa com corretoras que oferecem **taxas baixas** e plataformas simples de usar, especialmente se estás a dar os primeiros passos no mundo dos investimentos. Mais à frente no livro recomendamos algumas corretoras.
 :::
 
 O mercado de ações oferece várias oportunidades para crescer o teu dinheiro, mas também envolve riscos. A chave é aprender sobre os mercados, entender a **volatilidade** e escolher a corretora certa para investir.

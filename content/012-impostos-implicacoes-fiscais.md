@@ -95,6 +95,17 @@ Trabalhadores por conta própria devem emitir recibos de forma correta para evit
 
 ---
 
+### Devolução de Propinas
+
+Se reunires certos requisitos, poderás beneficiar da devolução de propinas, um incentivo fiscal:
+
+- **Montante:** Entre 697€ e 1.500€ por ano de licenciatura.
+- **Como solicitar:**
+  - Através do portal ePortugal, até 31 de maio do ano seguinte.
+  - Por transferência bancária ou abatimento no IRS.
+
+---
+
 ### Benefícios Fiscais para Poupança e Investimento
 
 #### PPR (Plano Poupança Reforma)
