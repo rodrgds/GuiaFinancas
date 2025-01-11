@@ -109,7 +109,7 @@ Ao escolher onde poupar, considera os seguintes fatores:
 
 ### Quando Deixar de Poupar e Investir?
 
-Depois de garantires um fundo de emergência sólido (6 a 12 meses de despesas), considera redirecionar o excedente para investimentos. Estes podem incluir:
+Depois de garantires um fundo de emergência sólido **(6 a 12 meses de despesas)**, considera redirecionar o excedente para investimentos. Estes podem incluir:
 - Fundos de investimento.
 - Ações.
 - Imobiliário.
