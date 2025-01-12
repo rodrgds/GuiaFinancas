@@ -16,7 +16,7 @@ Antes de contratares um seguro, faz uma lista do que realmente precisas de prote
 
 Ter um seguro não só te dá segurança financeira, mas também te ajuda a dormir mais tranquilo, sabendo que, se algo correr mal, tens um apoio para enfrentar a situação.
 
-### “ABC” dos Seguros
+### "ABC" dos Seguros
 
 - **Franquia**: É o valor que fica por tua conta se houver um acidente ou algum problema coberto pelo seguro (os **sinistros**, na linguagem técnica). Esse valor não é pago pela seguradora.
 - **Prémio**: É o que pagas regularmente para manter o seguro ativo. Podes pagar mensalmente, de 6 em 6 meses ou até anualmente, depende do contrato.

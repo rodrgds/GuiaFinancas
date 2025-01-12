@@ -95,5 +95,5 @@ Procura sempre plataformas com **baixas taxas de gestão** e **boa reputação**
 Escolher as **opções de investimento** certas depende do teu perfil de risco, objetivos financeiros e do tempo que estás disposto a esperar para obter os teus retornos. Lembra-te que **diversificar** os teus investimentos e começar cedo são as chaves para o sucesso no mundo dos investimentos.
 
 :::tip[Dica Final]
-Investir é uma jornada a longo prazo. Não te preocupes demasiado com as flutuações diárias do mercado. O mais importante é manteres a **disciplina** e **paciência**.
+Investir é uma jornada a longo prazo. Não te preocupes demasiado com as flutuações diárias do mercado. O mais importante é manteres a **disciplina** e **paciência**. A sério, a paciência é a chave!
 :::
