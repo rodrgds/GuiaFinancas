@@ -1,4 +1,5 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Contratos de Trabalho
 
@@ -41,7 +42,6 @@ Existem vários tipos de contrato, cada um adequado a contextos específicos. Ab
 - Responsável pelos próprios descontos (IRS e Segurança Social).
 - Usado frequentemente por freelancers ou para serviços autónomos.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Recibos Verdes e Atos Isolados
 
@@ -64,7 +64,6 @@ Existem vários tipos de contrato, cada um adequado a contextos específicos. Ab
   - Presencialmente num Serviço de Finanças.
   - Online, no Portal das Finanças.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Direitos e Deveres do Trabalhador
 
@@ -79,7 +78,6 @@ Existem vários tipos de contrato, cada um adequado a contextos específicos. Ab
 - Respeitar regulamentos internos.
 - Garantir a confidencialidade da empresa.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Salário Mínimo em Portugal
 
@@ -89,7 +87,6 @@ Em 2024, o salário mínimo nacional é de *820€ (valor bruto)*. É o montante
   Confirma se o salário bruto acordado inclui benefícios como subsídio de refeição ou outros complementos.
 ]
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Benefícios e Subsídios
 
@@ -98,7 +95,6 @@ Em 2024, o salário mínimo nacional é de *820€ (valor bruto)*. É o montante
 - *Subsídio de Natal:* Pago até dezembro, no valor de um mês de salário.
 - *Seguro de Saúde:* Em alguns contratos, especialmente para funções qualificadas.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Notas Finais
 

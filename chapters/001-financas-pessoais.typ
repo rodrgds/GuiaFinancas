@@ -1,6 +1,7 @@
+#import "../admonition.typ": *
+
 = O Guia Completo das Tuas Finanças Pessoais
 
-#let _sectionTitle = "Finanças Pessoais"
 
 *Disclaimer:* O conteúdo apresentado neste material tem fins informativos e educativos apenas. Não oferecemos consultoria financeira, de investimento ou qualquer outro tipo de aconselhamento profissional. As decisões financeiras devem ser tomadas com base nas tuas próprias pesquisas ou com o auxílio de um profissional qualificado. Não nos responsabilizamos por quaisquer perdas financeiras que possam ocorrer como resultado da aplicação das informações aqui fornecidas.
 

@@ -1,10 +1,10 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Impostos e Implicações Fiscais
 
 Os impostos têm um impacto significativo na nossa vida financeira, abrangendo rendimentos do trabalho, poupanças e investimentos. Entender como funcionam e quais os benefícios fiscais disponíveis é essencial para gerir o teu dinheiro e evitar surpresas.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Tipos de Impostos em Portugal
 
@@ -22,7 +22,6 @@ Os impostos têm um impacto significativo na nossa vida financeira, abrangendo r
 - Aplicado sobre vendas e prestações de serviços.
 - Para trabalhadores independentes, abaixo de *15.000€/ano* (limite atual), não é necessário cobrar IVA.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Como Preencher e Submeter o IRS
 
@@ -37,7 +36,6 @@ Submeter o IRS pode ser simples seguindo estes passos:
   Se usares o IRS automático, verifica que todas as deduções e benefícios estão corretamente aplicados. Benefícios como o *IRS Jovem* não são ativados automaticamente.
 ]
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === IRS Jovem
 
@@ -69,7 +67,6 @@ O *IRS Jovem* é um regime fiscal que oferece isenção parcial ou total de IRS 
   Este benefício *não é automático*. Certifica-te de que o solicitas na tua declaração ou através do teu empregador.
 ]
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Implicações Fiscais sobre Poupanças e Investimentos
 
@@ -82,7 +79,6 @@ O *IRS Jovem* é um regime fiscal que oferece isenção parcial ou total de IRS 
 - *Criptomoedas:* Imposto sobre mais-valias de até *28%*, aplicável em vendas com lucro.
 - *Imobiliário:* Tributação de *28%* sobre rendimentos de arrendamento e mais-valias em vendas, com deduções possíveis.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Cuidados com Recibos Verdes
 
@@ -93,7 +89,6 @@ Trabalhadores por conta própria devem emitir recibos de forma correta para evit
 + *Verificação de IVA e IRS:* Aplica retenção de IRS e IVA conforme o cliente e o serviço prestado.
 + *Seguro de acidentes de trabalho:* Obrigatório para trabalhadores independentes.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Devolução de Propinas
 
@@ -104,7 +99,6 @@ Se reunires certos requisitos, poderás beneficiar da devolução de propinas, u
   - Através do portal ePortugal, até 31 de maio do ano seguinte.
   - Por transferência bancária ou abatimento no IRS.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Benefícios Fiscais para Poupança e Investimento
 
@@ -118,7 +112,6 @@ Se reunires certos requisitos, poderás beneficiar da devolução de propinas, u
   Consulta um especialista financeiro para escolheres os melhores produtos de poupança e investimento, maximizando benefícios fiscais.
 ]
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Estratégias para Gestão Fiscal
 
@@ -126,6 +119,5 @@ Se reunires certos requisitos, poderás beneficiar da devolução de propinas, u
 + *Revisão de Benefícios:* Analisa regularmente as deduções fiscais e benefícios disponíveis, como o IRS Jovem.
 + *Consulta Profissionais:* Um consultor fiscal pode ajudar a maximizar poupanças e minimizar obrigações fiscais.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 Os impostos são uma parte inevitável da gestão financeira, mas com o conhecimento e as ferramentas certas, podes reduzir a carga fiscal e maximizar os teus benefícios. Planeia, organiza-te e tira o máximo partido das vantagens disponíveis!

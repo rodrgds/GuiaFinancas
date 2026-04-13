@@ -1,3 +1,5 @@
+#import "../admonition.typ": *
+
 == Conclusão
 
 Chegámos ao fim deste guia, mas a tua jornada financeira está apenas a começar! O que aprendeste até agora são os *fundamentos* e as *estratégias* que te ajudarão a tomar decisões financeiras mais informadas e inteligentes, desde a tua mesada até aos teus primeiros investimentos.

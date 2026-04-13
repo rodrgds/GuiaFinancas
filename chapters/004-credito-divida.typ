@@ -1,10 +1,10 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Crédito e Dívida
 
 Gerir crédito e dívida é uma das *habilidades mais importantes* para quem quer ter uma vida financeira saudável. Aqui vais aprender sobre os diferentes tipos de crédito, os cuidados essenciais antes de contrair um empréstimo e dicas práticas para tomares decisões conscientes.
 
-#let _sectionTitle = "Crédito e Dívida"
 
 #figure(
   image("../assets/images/credito-divida.jpeg", width: 80%),
@@ -27,7 +27,6 @@ Este tipo de crédito destina-se à compra de um carro, seja novo ou usado. As c
 ==== Cartões de Crédito
 Os *cartões de crédito* podem ser úteis para gerir despesas, mas são também uma das formas mais arriscadas de crédito. As taxas de juro são muito elevadas caso não pagues o saldo total até à data limite. Por isso, usa o cartão *apenas se tiveres um plano claro para pagar a dívida rapidamente*.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Pontos a Considerar ao Contrair Crédito
 
@@ -60,7 +59,6 @@ $400 - 400 = 0$
 
 Neste caso, seria arriscado contrair mais crédito.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Subtópicos Adicionais
 
@@ -74,7 +72,6 @@ Investir em educação é um excelente motivo para contrair crédito. Alguns ban
 ==== Consolidação de Dívidas
 Se já tens várias dívidas, podes *consolidá-las num único empréstimo* com condições mais favoráveis. Isto reduz o número de prestações mensais e pode até baixar o custo total. Contudo, certifica-te de que o novo crédito não prolonga demasiado o prazo, o que pode tornar o crédito mais caro no final.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Crédito: Uma Ferramenta, Não um Problema
 

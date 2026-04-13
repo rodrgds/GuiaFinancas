@@ -1,10 +1,10 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Poupar Dinheiro
 
 Poupar dinheiro é uma das *melhores formas de garantir um futuro financeiro estável e seguro*. Embora possa parecer um desafio com despesas constantes e tentações de consumo, criar o hábito de poupar é essencial para te *protegeres contra imprevistos e alcançares os teus objetivos financeiros*.
 
-#let _sectionTitle = "Poupar"
 
 #figure(
   image("../assets/images/poupar-dinheiro.jpeg", width: 80%),
@@ -24,7 +24,6 @@ A inflação reduz o valor real do teu dinheiro ao longo do tempo. Sem poupança
 
 Poupar também cria uma *rede de segurança para imprevistos*. Seja um acidente, uma reparação inesperada ou uma oportunidade de investimento, ter poupanças ajuda-te a lidar com estas situações sem recorrer a dívidas.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Métodos de Poupança
 
@@ -49,7 +48,6 @@ Divide o rendimento em diferentes categorias com percentagens atribuídas a cada
 + *Poupança de longo prazo (10%):* Para objetivos maiores, como casa ou reforma.
 + *Doações (10%):* Apoiar causas ou comunidades.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Estratégias para Poupar Dinheiro
 
@@ -59,7 +57,6 @@ Divide o rendimento em diferentes categorias com percentagens atribuídas a cada
 + *Atentar aos Preços de Supermercado:* Compara preços por unidade (kg, litro, etc.) para fazer escolhas mais económicas.
 + *Comparar Preços de Combustíveis:* Consulta o simulador da #link("https://precoscombustiveis.dgeg.gov.pt/")[DGEG] para encontrar o posto mais barato.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Onde Guardar Dinheiro
 
@@ -78,7 +75,6 @@ Existem várias formas de guardar e rentabilizar as poupanças. Cada uma tem van
 - O dinheiro fica imobilizado durante um período fixo.
 - Rentabilidade geralmente superior às contas poupança.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Poupança para Objetivos Específicos
 
@@ -87,7 +83,6 @@ Poupar com um objetivo concreto torna o processo mais motivador. Define:
 - *Montante necessário:* Quanto precisas para atingir o objetivo.
 - *Prazo:* Quanto tempo tens para juntar o valor.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Pontos Fundamentais da Poupança
 
@@ -99,7 +94,6 @@ Ao escolher onde poupar, considera os seguintes fatores:
 - *Baixos custos:* Sem encargos elevados para guardar ou movimentar o dinheiro.
 - *Possibilidade de reforços:* Facilidade em adicionar poupanças ao longo do tempo.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Quando Deixar de Poupar e Investir?
 
@@ -111,6 +105,5 @@ Depois de garantires um fundo de emergência sólido *(6 a 12 meses de despesas)
 
 Este livro aborda mais detalhes sobre investimentos e como começar a investir mais adiante.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 Poupar dinheiro é um passo essencial para a estabilidade financeira. Começa com pequenos hábitos, define objetivos claros e explora as opções disponíveis para fazer o teu dinheiro crescer de forma segura e eficiente.

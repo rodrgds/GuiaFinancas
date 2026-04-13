@@ -1,8 +1,8 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Orçamentação e Gestão de Dinheiro
 
-#let _sectionTitle = "Orçamentação"
 
 Agora que já conheces a importância da literacia financeira e como definir os teus objetivos, é hora de aprender a controlar o teu dinheiro. A *orçamentação* é uma das ferramentas mais poderosas para gerires as tuas finanças pessoais. Com um bom orçamento, consegues saber exatamente quanto dinheiro tens, para onde ele vai e como te preparar para o inesperado.
 
@@ -21,7 +21,6 @@ O primeiro passo para gerires o teu dinheiro é criar um orçamento. Este ajuda-
 + *Compara rendimentos e despesas:* Certifica-te de que gastas menos do que ganhas.
 + *Faz ajustes:* Reduz gastos onde for possível para criar espaço para poupança e investimentos.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Métodos de Orçamentação
 
@@ -44,7 +43,6 @@ Organiza o teu rendimento em categorias específicas, como:
 
 Usa aplicações digitais ou contas bancárias para gerir estes "frascos" e mantém-te fiel aos valores definidos.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Ferramentas Digitais para Orçamentação
 
@@ -55,7 +53,6 @@ Hoje em dia, tens à disposição várias ferramentas para facilitar a criação
 
 Estas ferramentas ajudam-te a manter um registo atualizado dos teus gastos e a garantir que cumpres o plano.
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 === Ajustar o Orçamento a Diferentes Situações
 
@@ -74,6 +71,5 @@ Situações inesperadas, como emergências de saúde ou reparações, podem abal
   Mantém o fundo de emergência numa conta separada e usa-o apenas para situações realmente importantes.
 ]
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 A orçamentação não é apenas um exercício de controlo; é um passo essencial para ganhares confiança na gestão do teu dinheiro e garantires que estás no caminho certo para os teus objetivos financeiros.

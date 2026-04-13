@@ -1,4 +1,5 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Ferramentas e Recursos Digitais
 

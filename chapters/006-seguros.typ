@@ -1,4 +1,5 @@
-#import "@preview/gentle-clues:1.3.1": *
+#import "../admonition.typ": *
+
 
 == Seguros
 
@@ -54,7 +55,6 @@ Ter um *seguro automóvel* em Portugal não é opcional -- é *obrigatório por 
   Experimenta negociar o prémio anual em vez de mensal. Pode trazer poupanças significativas!
 ]
 
-#line(length: 100%, stroke: 0.5pt + luma(200))
 
 ==== Seguro de Saúde
 
