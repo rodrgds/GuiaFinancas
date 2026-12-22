@@ -1,0 +1,11 @@
+%% Visual system for the book: the order of a personal-finance decision.
+%% Render with: npx @mermaid-js/mermaid-cli -i decision-flow.mmd -o decision-flow.svg -t neutral -b transparent
+flowchart LR
+  A[01 · Ver os números] --> B[02 · Dar uma função ao mês]
+  B --> C[03 · Proteger o essencial]
+  C --> D[04 · Escolher o risco]
+
+  classDef base fill:#ffffff,stroke:#087a36,stroke-width:2px,color:#111312;
+  classDef final fill:#d6f05f,stroke:#005b29,stroke-width:2px,color:#111312;
+  class A,B,C base;
+  class D final;

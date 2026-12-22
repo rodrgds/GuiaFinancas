@@ -36,6 +36,8 @@
           typstSource = "main.typ";
 
           fontPaths = [
+            "${pkgs.lato}/share/fonts/lato"
+            "${pkgs.libertinus}/share/fonts/truetype"
             "${pkgs.inter}/share/fonts/truetype"
             "${pkgs.source-sans-pro}/share/fonts/truetype"
             "${pkgs.source-sans}/share/fonts/truetype"
@@ -73,7 +75,7 @@
           packages = [
             watch-script
             pkgs.tinymist
-            pkgs.typstfmt
+            pkgs.typstyle
           ];
         };
       }

@@ -2,9 +2,6 @@
 
 = O Guia Completo das Tuas Finanças Pessoais
 
-
-*Disclaimer:* O conteúdo apresentado neste material tem fins informativos e educativos apenas. Não oferecemos consultoria financeira, de investimento ou qualquer outro tipo de aconselhamento profissional. As decisões financeiras devem ser tomadas com base nas tuas próprias pesquisas ou com o auxílio de um profissional qualificado. Não nos responsabilizamos por quaisquer perdas financeiras que possam ocorrer como resultado da aplicação das informações aqui fornecidas.
-
 == Importância das Finanças Pessoais
 
 Parabéns por investires neste eBook! Com esta decisão inteligente, deste um passo importante para transformares o rumo das tuas finanças. Este guia vai ensinar-te a *cuidar melhor do teu dinheiro, gerir o teu orçamento, poupar para o futuro* e até *investir de forma inteligente* -- tudo de maneira prática e simples.
