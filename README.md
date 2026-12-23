@@ -44,29 +44,10 @@ Esta edição foi revista em dezembro de 2026, com o Orçamento do Estado para 2
 
 ## Encontraste um erro?
 
-[Abre um issue](https://github.com/rodrgds/GuiaFinancas/issues/new) com a página, o que está mal e a fonte oficial. Se preferires corrigir tu, os capítulos estão em [`book/chapters`](book/chapters) e o [guia de escrita](notas/guia-de-escrita.md) explica o tom e as regras.
-
-## Compilar
-
-O livro é feito em [Typst](https://typst.app). As letras já vêm no repositório.
-
-```sh
-typst compile --font-path assets/fonts --ignore-system-fonts main.typ
-python3 notas/verifica.py   # verifica os capítulos
-```
-
-Com Nix, `nix build` faz o mesmo e `nix develop` traz as ferramentas.
-
-Para lançar uma versão, acrescenta a secção dela ao [`NOVIDADES.md`](NOVIDADES.md) e envia a tag:
-
-```sh
-git tag v2.1.0 && git push origin v2.1.0
-```
-
-O GitHub Actions compila o PDF e publica-o na [página das releases](https://github.com/rodrgds/GuiaFinancas/releases).
+[Abre um issue](https://github.com/rodrgds/GuiaFinancas/issues/new) com a página, o que está mal e a fonte oficial.
 
 ## Licença
 
 [CC BY-SA 4.0](LICENSE), Rodrigo Dias. Podes copiar, partilhar e adaptar, desde que digas de onde veio e mantenhas a mesma licença.
 
-Ficam de fora as imagens de sites em `assets/ecras`, que são das respetivas entidades, e a letra Crimson, que tem a [licença dela](assets/fonts/crimson/OFL.txt). Os desenhos d'*A Paródia*, de Rafael e Manuel Gustavo Bordalo Pinheiro, são de 1900 e estão em domínio público.
+Ficam de fora as imagens de sites, que são das respetivas entidades, e a letra Crimson, que tem a [licença dela](assets/fonts/crimson/OFL.txt). Os desenhos d'*A Paródia*, de Rafael e Manuel Gustavo Bordalo Pinheiro, são de 1900 e estão em domínio público.

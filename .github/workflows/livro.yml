@@ -1,3 +1,4 @@
+# Lançar uma versão: secção nova no NOVIDADES.md, depois git tag v2.1.0 && git push origin v2.1.0
 name: livro
 
 on:
