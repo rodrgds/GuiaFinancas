@@ -1,7 +1,7 @@
-"""Checks chapters against the writing guide: python3 notas/verifica.py 04-banco [more chapters]. No arguments means all of them."""
+"""Checks chapters against the writing guide: python3 .github/verifica.py 04-banco [more chapters]. No arguments means all of them."""
 import glob, re, sys, os
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-keys = set(re.findall(r'^@\w+\{([^,\s]+)', open('references.bib').read(), re.M))
+keys = set(re.findall(r'^@\w+\{([^,\s]+)', open('book/references.bib').read(), re.M))
 ids = 'inicio orcamento reserva banco contas credito salario irsjovem recibos irs apoios casa habitacao carro seguros familia antes produtos etf ppr impostos reforma burlas plano'.split()
 bad = r'—|–|é importante|em suma|no mundo de hoje|jornada|navegar|crucial|fundamental|robusto|mergulh|desbloque|poderos|você|celular|usuári|NÃO CONFIRMADO|SECUNDÁRIA'
 names = sys.argv[1:] or sorted(os.path.basename(f)[:-4] for f in glob.glob('book/chapters/[0-9]*.typ'))

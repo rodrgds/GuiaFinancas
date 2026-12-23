@@ -66,7 +66,7 @@ Uma página pode mudar de morada ou de conteúdo. Quando uma regra te custar din
   set par(justify: false, leading: 4.6pt, spacing: 8pt)
   show link: set text(fill: green)
   show regex("https?://\\S+"): _ => text(fill: green, style: "italic")[abrir]
-  bibliography("../references.bib", style: "american-medical-association", title: none)
+  bibliography("references.bib", style: "american-medical-association", title: none)
 }
 
 == Este livro é aberto

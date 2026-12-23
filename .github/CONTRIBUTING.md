@@ -2,7 +2,7 @@
 
 O livro chama-se "Da mesada ao milhão". É um guia de finanças pessoais para quem vive em Portugal.
 O capítulo 1 (`book/chapters/01-ponto-de-partida.typ`) é o modelo. Lê-o primeiro e imita a voz, o ritmo e a estrutura.
-A lista dos capítulos e a razão de cada parte estão em `notas/plano.md`.
+A ordem dos capítulos está em `main.typ`.
 
 ## Voz
 
@@ -96,16 +96,14 @@ Escreve "1 580 €" e "8%" com espaços normais. O livro trata dos espaços fixo
 
 ## Factos e fontes
 
-- Confirma cada facto na fonte oficial, na data em que escreves. As notas da primeira volta (`notas/factos-*.md`) são só um ponto de partida.
+- Confirma cada facto na fonte oficial, na data em que escreves.
 - O livro usa-se em 2027. Dá o valor de 2027 quando está publicado; senão dá o de 2026 e diz que é de 2026.
-- Cada regra legal, taxa, limite ou prazo leva a citação `@chave` do `references.bib`, colada à frase, antes do ponto. Só chaves que existem.
+- Cada regra legal, taxa, limite ou prazo leva a citação `@chave` do `book/references.bib`, colada à frase, antes do ponto. Só chaves que existem.
 - Refaz todas as contas com código antes de as escreveres.
 
 ## Verificar
 
 ```sh
-python3 notas/verifica.py 04-banco            # tem de dizer "ok"
-./ver-cap.sh 04-banco <pasta> 80              # PNG por página: abre-as e olha
+python3 .github/verifica.py 04-banco                                           # tem de dizer "ok"
+typst compile --font-path assets/fonts --ignore-system-fonts main.typ main.pdf  # abre as páginas e olha
 ```
-
-`?reserva?` a vermelho nas imagens é normal: a ligação só funciona no livro inteiro. Figuras e componentes já funcionam: não os mudes.

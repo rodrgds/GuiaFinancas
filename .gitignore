@@ -1,6 +1,4 @@
-export/
 .direnv/
-icons
 result
 __pycache__/
 
@@ -8,5 +6,5 @@ __pycache__/
 /main.pdf
 /da-mesada-ao-milhao.pdf
 
-# Pesquisa em bruto, com factos por confirmar.
-notas/pesquisa/
+# Pesquisa em bruto e edições antigas, só em local.
+/notas/

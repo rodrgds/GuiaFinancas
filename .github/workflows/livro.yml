@@ -30,7 +30,7 @@ jobs:
         with:
           typst-version: "0.15.1"
       - name: Verificar os capítulos
-        run: python3 notas/verifica.py
+        run: python3 .github/verifica.py
       - name: Compilar o PDF
         run: typst compile --font-path assets/fonts --ignore-system-fonts main.typ "$PDF"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
