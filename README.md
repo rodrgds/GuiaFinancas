@@ -22,11 +22,11 @@
 Quase todos os conselhos sobre dinheiro que vês na internet foram escritos para outro país. Este livro diz-te o que fazer em Portugal: em que site, em que menu, quanto tempo demora e quanto vale.
 
 - **24 capítulos curtos**, quase todos de três páginas. Cada um funciona sozinho e acaba com uma lista do que podes fazer hoje.
-- **47 dicas com o valor em euros.** As 25 que valem mais estão no fim, por ordem.
+- **47 dicas concretas**, 40 delas com o valor em euros. As 25 que valem mais estão no fim, por ordem.
 - **"Só cá":** IRS Jovem, Certificados de Aforro, serviços mínimos bancários e outras coisas que lá fora não existem ou funcionam de outra maneira.
 - **10 mensagens prontas** a copiar e enviar ao banco, aos recursos humanos ou à operadora.
 - **Um calendário para 2027**, com o que tens de tratar em cada mês.
-- **231 fontes**, quase todas oficiais, com ligação direta.
+- **231 fontes**, a maior parte oficiais, com ligação direta.
 
 | Parte | Capítulos |
 | --- | --- |

@@ -7,7 +7,7 @@ O livro foi reescrito de uma ponta à outra. São 24 capítulos em 98 páginas, 
 **O que há de novo**
 
 - Capítulos sobre bancos, contas da casa, IRS Jovem, recibos verdes, IRS, apoios do Estado, arrendar ou comprar, crédito à habitação, carro, família e heranças, o primeiro ETF e a reforma.
-- 47 dicas com o valor em euros e o tempo que demoram. As 25 que valem mais estão no fim, por ordem.
+- 47 dicas concretas, 40 delas com o valor em euros. As 25 que valem mais estão no fim, por ordem.
 - "Só cá": o que em Portugal funciona de outra maneira.
 - 10 mensagens prontas a copiar e enviar ao banco, aos recursos humanos ou à operadora.
 - Um calendário para 2027, mês a mês.
