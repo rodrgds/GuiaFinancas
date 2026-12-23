@@ -2,3 +2,11 @@ export/
 .direnv/
 icons
 result
+__pycache__/
+
+# O PDF sai nas releases.
+/main.pdf
+/da-mesada-ao-milhao.pdf
+
+# Pesquisa em bruto, com factos por confirmar.
+notas/pesquisa/

@@ -1,0 +1,64 @@
+name: livro
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: livro-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type != 'tag' }}
+
+env:
+  PDF: da-mesada-ao-milhao.pdf
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: typst-community/setup-typst@fbac17edf51dfb2f55acc53e0519c58fc4c9f597 # v5.3.3
+        with:
+          typst-version: "0.15.1"
+      - name: Verificar os capítulos
+        run: python3 notas/verifica.py
+      - name: Compilar o PDF
+        run: typst compile --font-path assets/fonts --ignore-system-fonts main.typ "$PDF"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: livro
+          path: ${{ env.PDF }}
+          if-no-files-found: error
+
+  publicar:
+    if: github.ref_type == 'tag'
+    needs: compilar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: livro
+      - name: Criar a release com o PDF
+        run: |
+          # As notas são a secção "## vX.Y.Z · título" do NOVIDADES.md.
+          titulo=$(sed -n "s/^## $TAG · //p" NOVIDADES.md)
+          test -n "$titulo" || { echo "Falta a secção $TAG no NOVIDADES.md"; exit 1; }
+          awk -v t="## $TAG ·" 'index($0, "## ") == 1 { on = index($0, t) == 1; next } on' NOVIDADES.md > notas-da-versao.md
+          gh release create "$TAG" "$PDF" --verify-tag --title "$titulo" --notes-file notas-da-versao.md
