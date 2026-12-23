@@ -7,7 +7,8 @@
 
 // Opens a chapter with a three-line title. The middle line is the green one.
 // `numero` and `resumo` feed the contents page.
-#let chapter(before, key, after, part: none, size: 41pt, numero: none, resumo: none) = {
+// `id` is how other chapters point here: #cap("reserva").
+#let chapter(before, key, after, part: none, size: 41pt, numero: none, resumo: none, id: none) = {
   pagebreak(weak: true)
   section-no.update(0)
   let full = [#before #key #after]
@@ -31,7 +32,7 @@
       line(length: 100%, stroke: hair)
     },
   ))
-  [#metadata((title: full, before: before, key: key, after: after, part: part, numero: numero, resumo: resumo)) <chapter-start>]
+  [#metadata((title: full, before: before, key: key, after: after, part: part, numero: numero, resumo: resumo, id: id)) <chapter-start>]
 }
 
 // Splits content into words so the drop cap knows where its three lines end.
@@ -101,13 +102,14 @@
 
 #let legenda(body) = text(size: 8.7pt, style: "italic", hyphenate: false, body)
 
-#let tabela(columns: auto, align: auto, total: false, nota: none, header, ..rows) = {
+// `ar` adds room above and below each row, for tables that own the page.
+#let tabela(columns: auto, align: auto, total: false, nota: none, tamanho: 10.2pt, ar: 0pt, header, ..rows) = {
   let n = header.len()
   let cols = if columns == auto { (1fr,) + (auto,) * (n - 1) } else { columns }
   let al = if align == auto { (left,) + (right,) * (n - 1) } else { align }
   let rows = rows.pos()
   block(width: 100%, breakable: false, above: 17pt, below: 18pt, {
-    set text(size: 10.2pt, hyphenate: false)
+    set text(size: tamanho, hyphenate: false)
     set par(justify: false, leading: 5.4pt)
     table(
       columns: cols,
@@ -116,8 +118,8 @@
       inset: (x, y) => (
         left: if x == 0 { 3pt } else { 5pt },
         right: if x == n - 1 { 3pt } else { 5pt },
-        top: if y == 0 { 5.5pt } else { 5pt },
-        bottom: if y == 0 { 5.5pt } else { 4.4pt },
+        top: if y == 0 { 5.5pt } else { 5pt + ar },
+        bottom: if y == 0 { 5.5pt } else { 4.4pt + ar },
       ),
       fill: (_, y) => if y == 0 { gray },
       table.hline(stroke: hair),
@@ -228,3 +230,209 @@
   set par(justify: false, leading: 4.6pt)
   align(center, legenda(body))
 })
+
+// "capítulo 3", linked. `#cap("reserva", so: true)` gives just the number.
+#let cap(id, so: false) = context {
+  let m = query(<chapter-start>).find(m => m.value.at("id", default: none) == id)
+  let n = if m == none { text(fill: red)[?#id?] } else { str(m.value.numero) }
+  let body = if so { n } else { [capítulo~#n] }
+  if m == none { body } else { link(m.location(), body) }
+}
+
+// Under a chapter title: what it is worth, how long it takes, where it is done.
+#let ficha(vale: none, demora: none, onde: none) = place(top + center, scope: "parent", float: true, clearance: 15pt, block(
+  width: 100%,
+  fill: paper,
+  stroke: (bottom: hair),
+  inset: (top: 0pt, bottom: 11pt),
+  {
+    let cells = (("Quanto vale", vale), ("Quanto demora", demora), ("Onde se faz", onde)).filter(c => c.at(1) != none)
+    set par(justify: false, leading: 4.8pt)
+    grid(
+      columns: (1fr,) * cells.len(),
+      column-gutter: 12pt,
+      ..cells.map(((k, what)) => align(center, {
+        tracked(k, fill: green, size: 7.2pt)
+        v(7pt, weak: true)
+        text(size: 11.4pt, style: "italic", hyphenate: false, what)
+      })),
+    )
+  },
+))
+
+// A tip worth money. `euros` is the number used to rank the list at the back.
+#let dica(titulo, vale: none, euros: 0, demora: none, body) = {
+  [#metadata((titulo: titulo, vale: vale, euros: euros)) <dica>]
+  block(width: 100%, breakable: false, above: 18pt, below: 19pt, fill: gray, inset: (x: 9pt, top: 9pt, bottom: 10pt), {
+    set par(justify: false, leading: 6pt, spacing: 8pt)
+    grid(
+      columns: (1fr, auto),
+      column-gutter: 8pt,
+      align: (left + bottom, right + bottom),
+      tracked([Dica] + if demora != none { [ · #demora] }, fill: green, size: 7.2pt),
+      if vale != none { text(size: 14.5pt, style: "italic", fill: green, hyphenate: false, vale) },
+    )
+    v(8pt, weak: true)
+    text(weight: "bold", hyphenate: false, titulo)
+    v(6pt, weak: true)
+    text(size: 10.2pt, body)
+  })
+}
+
+// What only works this way in Portugal. The little flag is green and red, like the book.
+#let bandeira = box(baseline: 0.6pt, stack(dir: ltr, rect(width: 4.6pt, height: 7pt, fill: green), rect(width: 6.9pt, height: 7pt, fill: red)))
+#let soca(body, titulo: "Só cá") = block(width: 100%, breakable: false, above: 18pt, below: 19pt, stroke: (left: 2pt + green), inset: (left: 10pt, y: 3pt), {
+  set par(justify: false, leading: 6.4pt, spacing: 9pt)
+  bandeira
+  h(6pt)
+  tracked(titulo, fill: green, size: 7.6pt, tracking: 0.24em)
+  v(8pt, weak: true)
+  body
+})
+
+// The clicks, in order: #caminho[Portal das Finanças][Cidadãos][Entregar][IRS]
+#let caminho(..passos) = block(width: 100%, breakable: false, above: 13pt, below: 14pt, {
+  set par(justify: false, leading: 6.6pt)
+  set text(size: 10.4pt, hyphenate: false)
+  passos.pos().map(p => text(style: "italic", p)).join([#h(4pt)#text(fill: green, "›")#h(4pt)])
+})
+
+// A page of a public site, framed. `marcas` are (x%, y%) numbered points; `chaves` explains them.
+#let ecra(ficheiro, site: none, data: none, marcas: (), chaves: (), nota: none, recorte: none) = figura(
+  {
+    set text(hyphenate: false)
+    block(width: 100%, stroke: hair, clip: true, {
+      if site != none {
+        block(width: 100%, fill: gray, inset: (x: 7pt, y: 4.5pt), below: 0pt, stroke: (bottom: hair), align(left, {
+          for _ in range(3) { box(baseline: -0.6pt, circle(radius: 1.9pt, stroke: 0.5pt + faint)); h(2.6pt) }
+          h(4pt)
+          text(size: 8.2pt, style: "italic", site)
+        }))
+      }
+      let img = image("/assets/ecras/" + ficheiro, width: 100%)
+      let shot = if recorte == none { img } else { box(width: 100%, height: recorte, clip: true, img) }
+      block(above: 0pt, below: 0pt, {
+        shot
+        for (i, (x, y)) in marcas.enumerate() {
+          place(top + left, dx: x - 7pt, dy: y - 7pt, circle(radius: 7pt, fill: red, stroke: 1pt + white, inset: 0pt, align(center + horizon, text(size: 8.6pt, fill: white, weight: "bold", top-edge: "cap-height", bottom-edge: "baseline", str(i + 1)))))
+        }
+      })
+    })
+    if chaves.len() > 0 {
+      v(7pt, weak: true)
+      set align(left)
+      set par(justify: false, leading: 4.8pt)
+      set text(size: 9.4pt)
+      grid(columns: (13pt, 1fr), row-gutter: 5pt, ..chaves.enumerate().map(((i, c)) => (text(fill: red, weight: "bold", str(i + 1)), c)).flatten())
+    }
+  },
+  nota: nota + if data != none { [ Página pública, vista em #data.] },
+)
+
+// Question and answer pairs, for the doubts everybody has.
+#let perguntas(..pares) = block(above: 14pt, below: 17pt, {
+  set par(justify: false)
+  for (q, r) in pares.pos() {
+    block(above: 12pt, below: 5.5pt, sticky: true, text(weight: "bold", style: "italic", q))
+    block(above: 0pt, below: 12pt, r)
+  }
+})
+
+// Opens a part: one 1900 cartoon, one sentence and the chapters inside.
+#let parte(numero, titulo, ficheiro, legenda-arte, body) = {
+  pagebreak(weak: true)
+  [#metadata((title: none, numero: none, part: titulo)) <chapter-start>]
+  page(columns: 1, header: none, footer: none, background: none, margin: (x: margin-x, top: 11mm, bottom: 11mm), {
+    set par(justify: false)
+    line(length: 100%, stroke: hair)
+    v(12pt, weak: true)
+    align(center, tracked("Parte " + numero, fill: green, size: 8.6pt))
+    v(24pt, weak: true)
+    align(center, text(size: 66pt, style: "italic", fill: green, top-edge: "cap-height", bottom-edge: "baseline", titulo))
+    v(26pt, weak: true)
+    line(length: 100%, stroke: hair)
+    v(16pt, weak: true)
+    align(center, block(width: 82%, { set text(size: 13pt); set par(leading: 7.4pt); body }))
+    v(1fr)
+    align(center, block(stroke: hair, clip: true, image("/assets/arte/" + ficheiro, height: 104mm)))
+    v(8pt, weak: true)
+    align(center, legenda(legenda-arte))
+    v(1fr)
+    line(length: 100%, stroke: hair)
+    v(11pt, weak: true)
+    context {
+      let caps = query(<chapter-start>).filter(m => m.value.at("part", default: none) == "Parte " + numero + " · " + titulo and m.value.numero != none)
+      set text(size: 10.4pt, hyphenate: false)
+      grid(
+        columns: (1fr, 1fr),
+        column-gutter: gutter,
+        row-gutter: 7pt,
+        ..caps.map(m => link(m.location(), grid(columns: (18pt, 1fr, auto), column-gutter: (0pt, 6pt), text(style: "italic", fill: green, str(m.value.numero)), m.value.title, str(counter(page).at(m.location()).first())))),
+      )
+    }
+  })
+}
+
+// A document drawn from scratch, with numbered points: a payslip, an energy bill, a loan sheet.
+// Rows are (label, value) or (label, value, n), where `n` is the number of a point. A row with one item is a heading.
+#let papel(titulo, canto: none, chaves: (), nota: none, ..linhas) = figura(
+  {
+    set text(size: 9.4pt, hyphenate: false)
+    set par(justify: false, leading: 4.4pt)
+    let mark(n) = box(width: 11pt, height: 11pt, baseline: 2.2pt, circle(radius: 5.5pt, fill: red, inset: 0pt, align(center + horizon, text(size: 7.6pt, fill: white, weight: "bold", top-edge: "cap-height", bottom-edge: "baseline", str(n)))))
+    block(width: 100%, stroke: hair, fill: white, inset: (x: 9pt, top: 9pt, bottom: 8pt), align(left, {
+      grid(columns: (1fr, auto), column-gutter: 6pt, align: (left + bottom, right + bottom), text(size: 11.4pt, weight: "bold", titulo), text(size: 8.6pt, style: "italic", canto))
+      v(6pt, weak: true)
+      line(length: 100%, stroke: hair)
+      v(5pt, weak: true)
+      grid(
+        columns: (14pt, 1fr, auto),
+        inset: (x: 0pt, y: 3.4pt),
+        align: (left + horizon, left + horizon, right + horizon),
+        ..linhas.pos().map(r => if type(r) != array or r.len() == 1 {
+          (grid.cell(colspan: 3, fill: gray, inset: (x: 4pt, y: 3.6pt), tracked(if type(r) == array { r.first() } else { r }, size: 6.8pt)),)
+        } else { (if r.len() > 2 { mark(r.at(2)) }, r.at(0), r.at(1)) }).flatten(),
+      )
+    }))
+    if chaves.len() > 0 {
+      v(7pt, weak: true)
+      set align(left)
+      set par(justify: false, leading: 4.8pt)
+      grid(columns: (15pt, 1fr), row-gutter: 5pt, ..chaves.enumerate().map(((i, c)) => (text(fill: red, weight: "bold", str(i + 1)), c)).flatten())
+    }
+  },
+  nota: nota,
+)
+
+// Words ready to copy and send.
+#let guiao(titulo, body) = block(width: 100%, breakable: false, above: 18pt, below: 19pt, stroke: 0.6pt + green, inset: (x: 10pt, top: 10pt, bottom: 11pt), {
+  set par(justify: false, leading: 6.2pt, spacing: 8pt)
+  tracked([Copia e envia], fill: green, size: 7.2pt, tracking: 0.24em)
+  v(7pt, weak: true)
+  text(weight: "bold", hyphenate: false, titulo)
+  v(6pt, weak: true)
+  text(size: 10.4pt, style: "italic", body)
+})
+
+// A page without columns: a full-width title, a line of text and a wide table.
+#let larga(before, key, after, resumo: none, intro: none, size: 36pt, body) = {
+  pagebreak(weak: true)
+  page(columns: 1, background: none, {
+    [#metadata((title: [#before #key #after], numero: none, part: none, resumo: resumo)) <chapter-start>]
+    v(-title-lift)
+    line(length: 100%, stroke: hair)
+    v(20pt, weak: true)
+    align(center, text(size: size, top-edge: "cap-height", bottom-edge: "baseline", hyphenate: false)[#before #text(style: "italic", fill: green, key) #after])
+    v(20pt, weak: true)
+    line(length: 100%, stroke: hair)
+    if intro != none { v(13pt, weak: true); align(center, block(width: 78%, { set par(justify: false); intro })) }
+    v(14pt, weak: true)
+    body
+  })
+}
+// "p. 41", linked to the opening of a chapter.
+#let pag(id) = context {
+  let m = query(<chapter-start>).find(m => m.value.at("id", default: none) == id)
+  if m == none { [?] } else { link(m.location(), text(fill: green, style: "italic", str(counter(page).at(m.location()).first()))) }
+}
+#let pags(..ids) = ids.pos().map(pag).join([, ])

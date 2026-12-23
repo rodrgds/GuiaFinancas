@@ -1,107 +1,80 @@
 #import "../components.typ": *
 #import "../figs/02.typ" as fig
 
-#chapter([Como fazer um], [orçamento], [que aguenta o mês], part: [Parte I · Organizar], numero: 2, resumo: [Dar destino ao dinheiro antes de o gastar e corrigir o plano com o extrato.])
+#chapter([Como fazer um], [orçamento], [que aguenta o mês], part: "Parte I · Organizar", numero: 2, id: "orcamento", resumo: [Um sistema de três contas que funciona sem folhas de cálculo e aguenta meses fracos.])
+#ficha(vale: [noites sem folhas de cálculo], demora: [20 minutos], onde: [na app do teu banco])
 
-#abertura("F")[azer um orçamento parece fácil no papel. Depois chega o dia vinte, aparece um seguro de que já não te lembravas e a conta deixa de bater certo. O problema raramente é falta de disciplina. Quase sempre é um plano feito para um mês que não existe.]
+#abertura("N")[inguém desiste de um orçamento porque a luz veio dez euros mais cara. Desiste porque ninguém quer passar o domingo à noite a classificar noventa pagamentos de MB WAY num Excel.]
 
-Um orçamento que funciona liga o mês ao ano, aguenta pequenos desvios e não rebenta quando o rendimento varia. É esse que vamos montar.
+Um bom orçamento não depende de força de vontade. Monta-se uma vez com transferências automáticas, liga o mês ao ano e aguenta meses mais fracos.
 
-== Liga o mês ao ano
+== Três contas em vez de noventa categorias
 
-Um *orçamento* decide para onde vai o teu dinheiro antes de o gastares. Deve cobrir o ano inteiro, mesmo que o revejas todos os meses. Se gastas mais do que ganhas, o primeiro passo é fechar esse défice @todoscontam-orcamento.
+A Marta e o Rui vivem em Setúbal com a Clara, de dois anos. Entram 2 900 € líquidos por mês: 2 080 € da Marta e 820 € do Rui. Em vez de apontarem cafés, dividem o dinheiro logo no dia do ordenado por três contas.
 
-Parte do valor líquido que entra na conta e separa tudo em quatro grupos:
+Na *conta do ordenado* ficam as despesas fixas por débito direto (renda, luz, água, telecomunicações) e uma *margem* pequena. Essa folga evita o *descoberto* (conta a negativo a pagar juros ao banco).
 
-- *obrigações:* renda, prestações, impostos e contratos;
-- *necessidades variáveis:* comida, luz, água, transportes e saúde;
-- *despesas futuras:* seguros, revisões, propinas, reserva e objetivos;
-- *escolhas:* jantares, subscrições e compras que podem esperar.
+No dia seguinte ao salário saem duas transferências automáticas. Uma vai para a conta do *dia a dia*, com cartão próprio, para comida, passe e saídas. A outra vai para a conta de *guardar*, longe desse cartão, para anuais, reserva e objetivos.
 
-Fixo não quer dizer essencial. Uma subscrição de música custa o mesmo todos os meses e continua a ser dispensável. A comida varia todas as semanas e não a podes cortar a zero.
+#figura(fig.tres-contas, flutua: top, nota: [Exemplo ilustrativo. Da conta do ordenado saem 1 160 € para o dia a dia e 620 € para guardar.])
 
-O segredo está no terceiro grupo. Divide pelos meses que faltam tudo o que pagas uma vez por ano. Um seguro de 360 € em dezembro pede 30 € por mês desde janeiro. Esse dinheiro não sai da reserva de emergência, porque dezembro aparece no calendário todos os anos.
+O saldo dessa conta responde sozinho à pergunta “posso gastar?”. Não apontas nada, e o dinheiro da renda e do seguro nunca sai por distração num jantar.
 
-#figura(fig.seguro-ano, nota: [Exemplo ilustrativo. 360 € ÷ 12 = 30 € por mês.])
+Para não pagares comissões a triplicar, usa contas gratuitas ou subcontas na mesma app (#cap("banco")).
 
-Quem guarda os 30 € todos os meses nem sente dezembro. Quem não guarda sente-o como se fosse azar.
+#regra[Automatiza duas transferências no dia seguinte ao ordenado. Paga o dia a dia num cartão à parte e esquece as folhas de cálculo.]
 
-#regra[Divide as despesas anuais por doze e mete-as no orçamento mensal. Um gasto raro que já conheces não é um imprevisto.]
+== Quanto vai para cada conta
 
-== Usa os teus números
+A regra americana dos 50/30/20 parte-se ao meio em Portugal assim que a renda leva metade do salário. Um *orçamento* nasce do teu extrato, não de percentagens decoradas @todoscontam-orcamento.
 
-As regras por percentagens servem para começar a pensar, mas não são lei. Falham depressa quando a renda leva metade do ordenado ou quando surge uma despesa de saúde grande.
+A Marta e o Rui olharam para os últimos três meses e dividiram os 2 900 € em seis linhas. Ficam 1 040 € para renda e contas, 780 € para comida, saúde e transportes, e 120 € para despesas anuais. O resto vai para a entrada da casa (500 €), escolhas (380 €) e margem (80 €).
 
-Usa o teu extrato. Se nos últimos meses gastaste entre 240 € e 290 € em comida, não escrevas 180 € só para o plano parecer bonito. Um orçamento que te obriga a passar fome dura três dias.
+#figura(fig.casal-plano, flutua: top, nota: [Exemplo ilustrativo. 1 040 + 780 + 120 + 500 + 380 + 80 = 2 900 €])
 
-Deixa também uma *margem*, um pequeno valor sem destino. Absorve os pequenos desvios do mês e evita o *descoberto* (ficar com a conta a negativo e pagar juros ao banco).
+Na conta do ordenado ficam 1 120 € (1 040 € fixos e 80 € de margem). Para o dia a dia seguem 1 160 € (780 € + 380 €). Para guardar seguem 620 € (120 € + 500 €).
 
-Vê o plano do Rui. Ele recebe 1 620 € líquidos e dá destino a cada euro: 770 € para casa e contas, 340 € para comida, luz e transportes, 65 € para despesas anuais, 150 € para reserva e objetivo, 240 € para escolhas e 55 € de margem. A soma dá 1 620 €.
+Se a tua renda sozinha leva 45% ou mais do ordenado, cortar dois cafés não chega. Ataca primeiro a linha grande: renegocia o contrato, divide casa ou muda de zona. Até aos 35 anos, vê o *Porta 65 Jovem*, que aceita candidaturas mesmo antes de assinares contrato @porta65 (#cap("casa")).
 
-#figura(fig.rui-plano, nota: [Exemplo ilustrativo. 770 + 340 + 65 + 150 + 240 + 55 = 1 620 €])
+Só depois faz sentido espremer luz, net e banco (#cap("contas")). E se um mês correr mal, acerta os valores no mês seguinte em vez de tirares da reserva @todoscontam-orcamento.
 
-Repara que a poupança entra no plano como outra conta qualquer. Se esperares pelo que sobra no dia trinta, quase nunca sobra nada.
+== O ano cabe no mês
 
-#regra[Faz o orçamento com o que gastaste mesmo, não com o que gostavas de gastar. Deixa sempre uma pequena margem sem destino.]
+Seguro do carro, IUC, dentista, revisão e prendas voltam todos os anos. Soma tudo e divide por doze. Um seguro de 360 € em dezembro pede 30 € por mês desde janeiro. A Marta e o Rui guardam 120 € por mês (1 440 € por ano) e dezembro deixa de ser um susto.
 
-== Corrige o plano com o extrato
+#figura(fig.seguro-ano, flutua: top, nota: [Exemplo ilustrativo. 360 € ÷ 12 = 30 € por mês.])
 
-O primeiro orçamento quase nunca acerta. O plano só melhora quando, no fim do mês, comparas o previsto com o que saiu mesmo da conta.
+Além dos doze meses, o casal recebe dois subsídios (férias e Natal): 5 800 € ao todo (2 900 € × 2). Sem destino marcado, desaparecem em duas semanas. A ordem é clara: primeiro o que falta das despesas anuais, depois a reserva ou a entrada da casa (#cap("reserva")), e só no fim férias e compras.
 
-O Rui fez as contas. Gastou mais 10 € em casa e contas, mais 25 € em comida, luz e transportes e mais 30 € em escolhas. As despesas anuais e a reserva ficaram certas.
+#dica([Marca o destino dos subsídios antes de caírem], vale: [um subsídio inteiro], demora: [10 min])[Na app do banco, agenda uma transferência para o dia seguinte aos subsídios de férias e de Natal. Se guardarem metade antes de olharem para o saldo, a Marta e o Rui juntam 2 900 € por ano para a entrada da casa.]
 
-#tabela(
-  columns: (1fr, auto, auto, auto),
-  align: (left, right, right, right),
-  nota: [Exemplo ilustrativo. Valores em euros.],
-  ([Grupo], [Prev.], [Real], [Dif.]),
-  ([Casa e contas], [770], [780], [+10]),
-  ([Comida, luz, transp.], [340], [365], [+25]),
-  ([Despesas anuais], [65], [65], [0]),
-  ([Reserva e objetivo], [150], [150], [0]),
-  ([Escolhas], [240], [270], [+30]),
-  ([Margem], [55], [−10], [−65]),
-)
+#soca[Em Portugal, os subsídios só podem ser pagos em *duodécimos* (divididos pelos doze meses) por acordo escrito entre ti e a empresa, com retenção de IRS proporcional @at-cirs-99c. Se aceitares, aumenta logo a transferência automática mensal; senão esse dinheiro vai-se no supermercado sem dares por isso.]
 
-Os três desvios somaram 65 €. Como a margem era de 55 €, faltaram 10 €. Nenhum parecia grande sozinho, mas juntos passaram a linha.
-
-#figura(fig.rui-desvio, nota: [Exemplo ilustrativo. 10 + 25 + 30 = 65 €; 55 − 65 = −10 €])
-
-No mês seguinte, o Rui sobe as duas linhas que subestimou e corta 35 € nas escolhas. Não tira dinheiro da reserva para esconder o desvio.
-
-Para não chegares ao fim do mês às escuras, revê o plano uma vez por semana. Dez minutos chegam: olha para o saldo, confirma os débitos da semana seguinte e vê quanto falta em cada grupo.
-
-#regra[Compara o previsto com o real no fim de cada mês. Ajusta as linhas que falharam em vez de abandonares o plano.]
+#regra[Divide as despesas anuais por doze e dá destino aos subsídios antes de entrarem. Um gasto com data marcada nunca é imprevisto.]
 
 == Vive com o mês mais fraco
 
-Quando o rendimento muda todos os meses, planear pelo melhor mês é pedir problemas. A Joana faz trabalhos por conta própria. Em seis meses recebeu 1 100 € em janeiro, 1 750 € em fevereiro, 1 300 € em março, 980 € em abril, 2 100 € em maio e 1 450 € em junho.
+Se tens salário fixo, podes saltar esta secção. Se trabalhas a recibos verdes ou a comissões, esta regra segura-te o ano.
 
-Se vivesse ao ritmo dos 2 100 € de maio, faltava-lhe dinheiro em cinco dos seis meses. Por isso, constrói o mês à volta do valor mais baixo: 980 €.
+O Tiago tem 29 anos, é designer em Coimbra e trabalha a recibos verdes. Em seis meses recebeu 1 100 €, 1 750 €, 1 300 €, 980 €, 2 100 € e 1 450 €. Se vivesse ao ritmo dos 2 100 € de maio, faltava-lhe dinheiro em cinco meses.
 
 #conta([plano mensal = o mês mais fraco], caixa: true)
 
 #figura(fig.rendimento-irregular, flutua: top, nota: [Exemplo ilustrativo. Mínimo de 980 € em abril; tudo acima entra por ordem de prioridade.])
 
-Sempre que entra mais de 980 €, a Joana decide o destino antes de gastar. Como trabalha por conta própria, separa primeiro impostos e Segurança Social. Esse dinheiro passa pela conta dela, mas não é dela. Só depois reforça despesas anuais, reserva e escolhas.
+O Tiago paga as contas fixas com base nos 980 €. Nos meses acima dessa linha, transfere primeiro IRS e Segurança Social para uma conta à parte, porque esse dinheiro não é dele (#cap("recibos")). Só depois reforça anuais, reserva e escolhas.
 
-#regra[Com rendimento irregular, constrói o mês pelo valor mais baixo em que podes confiar. Decide o destino do extra antes de o gastar.]
+#regra[Com rendimento irregular, monta o mês pelo valor mais baixo em que confias. Nos meses altos, separa impostos e Segurança Social primeiro.]
 
-#folha-coluna(
-  [O teu plano],
-  columns: (1.5fr, 0.8fr, 0.8fr),
-  ([Grupo], [Previsto], [Real]),
-  ([Obrigações], linha, linha),
-  ([Necessidades], linha, linha),
-  ([Despesas futuras], linha, linha),
-  ([Escolhas], linha, linha),
-  ([*Margem*], linha, linha),
+#perguntas(
+  ([Não chega uma conta se eu tiver disciplina?], [Separar contas tira a tentação da frente. Não precisas de força de vontade todos os dias se o dinheiro sair no dia um.]),
+  ([Como dividir contas num casal com salários diferentes?], [A meias aperta quem ganha menos. No #cap("familia") tens a conta da Marta e do Rui à proporção dos rendimentos.]),
 )
 
 #hoje(
-  [Separa as tuas despesas nos quatro grupos.],
-  [Divide as despesas anuais por doze meses.],
-  [Deixa uma margem pequena sem destino fixo.],
-  [Se o rendimento varia, usa o mês mais fraco.],
-  [Marca dez minutos semanais para rever o extrato.],
+  [Abre uma conta sem comissões para o dia a dia.],
+  [Programa duas transferências no dia seguinte ao ordenado.],
+  [Soma as despesas anuais e divide por doze.],
+  [Decide já para onde vai o próximo subsídio.],
+  [Com rendimento irregular, fixa o teu mês mínimo.],
 )

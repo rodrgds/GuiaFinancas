@@ -129,3 +129,61 @@
   if neg { "−" + out } else { out }
 }
 #let eur(n, decimals: 0) = num(n, decimals: decimals) + "\u{202f}€"
+
+// Horizontal bars, one per row: (label, value, fill, text at the end). `lw` is the label column.
+#let barras(rows, lw: 78pt, rh: 23pt, bh: 13pt, max: none, end: 46pt) = canvas(rows.len() * rh + 2pt, {
+  let m = if max == none { calc.max(..rows.map(r => r.at(1))) } else { max }
+  let k = (column-width - lw - end) / m
+  for (i, (name, v, f, t)) in rows.enumerate() {
+    let y = i * rh + rh / 2
+    lbl(lw - 7pt, y, name, at: right + horizon)
+    bx(lw, y - bh / 2, v * k, bh, fill: f)
+    lbl(lw + v * k + 5pt, y, t, at: left + horizon, fill: if f == hatch-red { red } else if f == hatch { green } else { ink })
+  }
+  ln((lw, 0pt), (lw, rows.len() * rh), stroke: 0.8pt + ink)
+})
+// Side-by-side stacked columns. Each column: (name, ((value, label, fill, colour), ...)). Bottom part first.
+#let colunas(cols, height: 130pt, max: none, gap: 26pt, pad-x: 12pt) = canvas(height + 34pt, {
+  let base = height + 6pt
+  let tot = cols.map(c => c.at(1).map(p => p.at(0)).sum())
+  let k = height / (if max == none { calc.max(..tot) } else { max })
+  let w = (column-width - 2 * pad-x - gap * (cols.len() - 1)) / cols.len()
+  for (i, (name, parts)) in cols.enumerate() {
+    let x = pad-x + i * (w + gap)
+    let y = base
+    for (v, l, f, c) in parts {
+      let h = v * k
+      bx(x, y - h, w, h, fill: f)
+      if l != none { lbl(x + w / 2, y - h / 2, if f == none { l } else { box(fill: paper, outset: 1.8pt, l) }, fill: c, size: 8.9pt) }
+      y -= h
+    }
+    lbl(x + w / 2, base + 5pt, name, at: center + top)
+  }
+  ln((0pt, base), (column-width, base), stroke: 0.8pt + ink)
+})
+
+// Two bars per row, one above the other: (label, first value, second value, text 1, text 2). The second is the green one.
+#let pares(rows, lw: 78pt, bh: 12pt, gap: 13pt, max: none, end: 48pt, nomes: none, cheio: hatch) = {
+  let rh = 2 * bh + 3pt + gap
+  let top-y = if nomes == none { 0pt } else { 22pt }
+  canvas(top-y + rows.len() * rh, {
+    let m = if max == none { calc.max(..rows.map(r => calc.max(r.at(1), r.at(2)))) } else { max }
+    let k = (column-width - lw - end) / m
+    let tint = if cheio == hatch-red { red } else { green }
+    if nomes != none {
+      bx(lw, 2pt, 10pt, 8pt)
+      lbl(lw + 14pt, 6pt, nomes.at(0), at: left + horizon, size: 9pt)
+      bx(lw + 82pt, 2pt, 10pt, 8pt, fill: cheio)
+      lbl(lw + 96pt, 6pt, nomes.at(1), at: left + horizon, size: 9pt, fill: tint)
+    }
+    for (i, (name, a, b, ta, tb)) in rows.enumerate() {
+      let y = top-y + i * rh + gap / 2
+      lbl(lw - 7pt, y + bh + 1.5pt, name, at: right + horizon)
+      bx(lw, y, a * k, bh)
+      lbl(lw + a * k + 5pt, y + bh / 2, ta, at: left + horizon)
+      bx(lw, y + bh + 3pt, b * k, bh, fill: cheio)
+      lbl(lw + b * k + 5pt, y + 1.5 * bh + 3pt, tb, at: left + horizon, fill: tint)
+    }
+    ln((lw, top-y), (lw, top-y + rows.len() * rh), stroke: 0.8pt + ink)
+  })
+}

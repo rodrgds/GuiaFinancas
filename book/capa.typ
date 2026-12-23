@@ -14,7 +14,7 @@
   v(34pt, weak: true)
   line(length: 100%, stroke: hair)
   v(15pt, weak: true)
-  align(center, text(size: 15pt, style: "italic")[Doze capítulos, contas pequenas e uma regra de cada vez])
+  align(center, text(size: 15pt, style: "italic")[Vinte e quatro capítulos, contas pequenas e as regras de cá])
   v(1fr)
   milhao
   v(10pt, weak: true)
@@ -26,5 +26,5 @@
   v(9pt, weak: true)
   tracked([Rodrigo Dias], size: 8.6pt)
   h(1fr)
-  tracked([Edição de dezembro de 2026], size: 8.6pt)
+  tracked([2.ª edição, para usar em 2027], size: 8.6pt)
 })

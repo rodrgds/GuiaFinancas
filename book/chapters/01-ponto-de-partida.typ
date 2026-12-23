@@ -1,118 +1,79 @@
 #import "../components.typ": *
 #import "../figs/01.typ" as fig
 
-#chapter([Como saber], [onde estás], [com o teu dinheiro], part: [Parte I · Organizar], numero: 1, resumo: [Dois números: o que te sobra por mês e o que tens ao todo.])
+#chapter([Como saber], [onde estás], [com o teu dinheiro], part: "Parte I · Organizar", numero: 1, id: "inicio", resumo: [O que te sobra por mês, o que tens ao todo e para onde vai o próximo euro.])
+#ficha(vale: [até 430 € em subscrições], demora: [uma hora], onde: [no extrato do banco])
 
-#abertura("S")[abes quanto ganhas. Mas sabes quanto gastaste no mês passado? A diferença entre os dois é o que tens para poupar, para pagar dívidas ou para deixar de te preocupar. Quase ninguém a sabe de cor.]
+#abertura("S")[abes quanto ganhas. Mas sabes quanto te sobrou no mês passado? Quase ninguém sabe de cor, e é esse número que decide tudo o resto: se podes poupar, se aguentas uma prestação, se já é altura de investir.]
 
-Este capítulo dá-te dois números: quanto te sobra por mês e quanto tens ao todo. Precisas de uma hora, do extrato do banco e de alguma honestidade. Todas as contas são de somar e subtrair.
+Este capítulo dá-te dois números e uma ordem. Precisas de uma hora, do extrato e de alguma honestidade.
 
-== Junta os papéis
+== O mês faz-se com doze salários
 
-Vai buscar os movimentos dos últimos *três meses*. Se neles não aparecerem férias, propinas ou seguros, usa os últimos doze. Depois separa tudo em quatro grupos.
+Vai buscar os movimentos dos últimos três meses. Antes de somares, resolve quatro dúvidas que estragam a conta:
 
-#tabela(
-  columns: (auto, 1fr),
-  align: (left, left),
-  ([Grupo], [O que entra]),
-  ([*Recebes*], [Salário líquido, bolsa, pensão, biscates]),
-  ([*Gastas*], [Casa, contas, comida, transportes, lazer]),
-  ([*Tens*], [Contas, depósitos e investimentos, ao valor de hoje]),
-  ([*Deves*], [Cartão, crédito pessoal, carro, casa, atrasos]),
+- *Subsídios de férias e de Natal:* ficam de fora. O mês tem de se pagar sem eles.
+- *Cartão refeição:* conta como dinheiro que recebes, porque paga comida que ias pagar na mesma.
+- *Casa dividida:* conta só a tua parte da renda e das contas.
+- *Passar dinheiro para a poupança:* não é um gasto. Continua a ser teu.
+
+#soca[Cá recebes 14 salários por ano, não 12. Os livros americanos mandam dividir o ano por doze e gastar por esse valor. Se fizeres isso, em abril estás a gastar o Natal.]
+
+A Inês tem 25 anos e começou a trabalhar no Porto. Entram-lhe 1 246 € na conta e 168 € no cartão refeição, ou seja, 1 414 € por mês. Partilha um T2 com a Joana, e a parte dela na renda e nas contas são 475 €.
+
+Vão mais 370 € para comida, passe e saúde, 180 € para um crédito que pagou o mestrado e 200 € para sair e comprar coisas. Falta a linha de que ninguém se lembra: dentista, prendas, férias e seguro do telemóvel somam 828 € por ano, que são 69 € por mês.
+
+#figura(fig.ines-mes, flutua: top, nota: [Exemplo ilustrativo. 1 414 − 1 294 = 120 €])
+
+Sobram-lhe *120 €*. Sem a linha dos gastos anuais, a Inês jurava que eram 189 €. É essa diferença que faz tantos meses “bons” acabarem mal.
+
+#dica([Apaga as subscrições de que já não te lembras], vale: [432 € por ano], euros: 432, demora: [10 min])[Na app do banco, abre a lista de débitos diretos e os movimentos do cartão. Três subscrições esquecidas de 12 € por mês são 432 € por ano. O que não usaste nos últimos dois meses, cancela hoje.]
+
+== O que tens, menos o que deves
+
+O segundo número é o *património líquido*. Imagina que hoje vendias tudo e pagavas todas as dívidas. É o que ficava. A Inês tem 2 700 € no banco e ainda deve 4 200 € do mestrado.
+
+#figura(fig.ines-patrimonio, flutua: top, nota: [Exemplo ilustrativo. 2 700 − 4 200 = −1 500 €])
+
+Um valor negativo aos 25 anos não é um chumbo. É um diploma por pagar. O que interessa é a direção em que o número anda.
+
+Uma dívida é *tudo o que falta pagar*, não a prestação do mês. Se não te lembras de todas, há uma lista oficial: o *mapa de responsabilidades de crédito*. É gratuito, pede-se no portal do Banco de Portugal e mostra tudo o que os bancos comunicaram em teu nome, com ou sem atraso @bportugal-crc.
+
+#regra[Pede o teu mapa de crédito uma vez por ano. Se lá estiver uma dívida que não conheces, descobriste-a a tempo.]
+
+== Para onde vai o próximo euro
+
+Já sabes que sobram 120 €. A dúvida seguinte é a mais repetida de todas: poupo, pago dívidas ou invisto? A resposta é uma escada. Sobes um degrau quando o de baixo está feito.
+
+#figura(fig.escada-prioridades, flutua: top, nota: [Se um degrau não é para ti, passa ao seguinte.])
+
+O degrau 3 é um mês de despesas essenciais, para um pneu furado não ir parar ao cartão de crédito. No degrau 4, “cara” quer dizer mais do que esperas ganhar a investir. Um cartão a 15% paga-se já. Um crédito da casa a 3% pode ir andando ao lado do resto.
+
+Quem tem *IRS Jovem*, ou uma empresa que oferece alguma coisa, trata disso antes de subir a escada. É dinheiro que não te custa um mês de poupança (#cap("irsjovem") e #cap("salario")).
+
+A Inês está entre o 4 e o 5. O crédito do mestrado cobra 8%, por isso não tem pressa de investir. Ainda assim, tem 2 700 € de reserva e a dívida desce sozinha todos os meses.
+
+#regra[Primeiro o que tem data, depois um mês de reserva, depois as dívidas caras. Investir vem no fim, com o resto arrumado.]
+
+== Volta a medir daqui a seis meses
+
+Um número sozinho diz pouco. Dois números com datas diferentes contam uma história. A Inês guardou os 120 € todos os meses e continuou a pagar a prestação. Uma linha sobe, a outra desce.
+
+#figura(fig.ines-seis-meses, flutua: top, nota: [Exemplo ilustrativo. Ao fim de 6 meses: 3 420 − 3 273 = 147 €])
+
+Em seis meses passou de −1 500 € para *147 €*. Não teve nenhum aumento nem sorte. Fez a mesma coisa seis vezes.
+
+Mede sempre da mesma maneira. Se hoje contas o carro pelo que valeria numa venda, faz igual da próxima vez. E compara-te contigo, nunca com o vizinho.
+
+#perguntas(
+  ([E se o meu saldo der negativo?], [Então ainda não há euro para distribuir. Começa pelo #cap("orcamento") e pelo #cap("contas"), que é onde se corta sem doer.]),
+  ([Conto a casa e o carro no património?], [Sim, pelo que valem hoje numa venda, e o crédito que falta conta como dívida.]),
 )
-
-Há três enganos comuns. O limite do cartão não é dinheiro teu. Passar dinheiro da conta à ordem para a poupança não é um gasto. E uma dívida não é a prestação do mês, é *tudo o que falta pagar*.
-
-Não te lembras de todos os créditos? O Banco de Portugal tem uma lista. Chama-se mapa de responsabilidades de crédito, é gratuito e mostra o que os bancos comunicaram em teu nome, com ou sem atraso @bportugal-crc.
-
-#regra[Se não está no extrato, na fatura ou no contrato, é um palpite. Faz as contas com papéis, não com a memória.]
-
-== O que sobra no mês
-
-O primeiro número é o *saldo mensal*. Diz-te se o mês se pagou a si próprio ou se foste buscar dinheiro a outro lado.
-
-#conta([saldo = o que recebes − o que gastas])
-
-A Marta recebe 1 580 € líquidos. Gasta 650 € em casa e contas, 380 € em comida, transportes e saúde, 180 € na prestação do crédito e 170 € em compras e lazer.
-
-Falta uma parte que quase nunca aparece na conta do mês: o que só se paga uma vez por ano. A Marta soma seguros, IUC e prendas e chega a 960 €. A dividir por doze, são 80 € por mês.
-
-#figura(fig.marta-mes, flutua: top, nota: [Exemplo ilustrativo. 1 580 − 1 460 = 120 €])
-
-Sem os 80 €, a Marta julgava que lhe sobravam 200 €. Sobram 120 €. A diferença é a razão de tantos meses “bons” acabarem mal quando chega o seguro.
-
-#regra[Divide por doze tudo o que pagas uma vez por ano e mete-o no mês. Um gasto raro continua a ser um gasto.]
-
-== O que tens ao todo
-
-O segundo número é o *património líquido*. Imagina que hoje vendias tudo e pagavas todas as dívidas. É o que ficava.
-
-#conta([património líquido = o que tens − o que deves])
-
-A Marta tem 2 700 € no banco e deve 4 200 € do crédito pessoal. O resultado é negativo.
-
-#figura(fig.marta-patrimonio, nota: [Exemplo ilustrativo. 2 700 − 4 200 = −1 500 €])
-
-Um valor negativo não é um chumbo. É normal no início da vida adulta ou logo a seguir a uma compra a crédito. O que interessa é a direção: se o número sobe de seis em seis meses, estás a andar bem.
-
-Usa sempre o mesmo critério. Se hoje contas o carro pelo que valeria numa venda, faz igual da próxima vez. Senão, estás a medir a régua e não a mesa.
-
-#regra[O saldo diz como correu o mês. O património diz para onde vais. Compara-te contigo há seis meses, nunca com o vizinho.]
-
-== Dá um número ao objetivo
-
-“Quero poupar mais” não é um plano, porque nunca sabes se já lá chegaste. Um objetivo precisa de *valor* e de *data*. Com os dois, a conta faz-se sozinha.
-
-#conta([por mês = (valor − o que já tens) ÷ meses], caixa: true)
-
-O computador da Marta está a dar as últimas. Um novo custa 480 € e ela quer comprá-lo daqui a oito meses, sem crédito. Ainda não guardou nada: 480 ÷ 8 = *60 € por mês*. Cabe nos 120 € que lhe sobram e ainda deixa 60 € para outra coisa.
-
-#figura(fig.marta-computador, nota: [Exemplo ilustrativo. 8 × 60 = 480 €])
-
-E se não coubesse? Então só há três saídas: baixar o valor, adiar a data ou cortar noutra despesa. Fingir que cabe não é uma delas.
-
-Quando há vários objetivos, a ordem importa:
-
-#passos(
-  [O que tem data e consequências: casa, comida, luz, impostos e prestações.],
-  [O que já está em atraso.],
-  [Uma primeira reserva para imprevistos.],
-  [As despesas grandes que já sabes que vêm aí.],
-  [As dívidas caras e, depois, a reserva completa.],
-  [Tudo o resto, incluindo investir.],
-)
-
-#regra[Um objetivo sem valor e sem data é um desejo. Escreve os dois e divide pelos meses que faltam.]
-
-== Volta a medir
-
-Um número sozinho diz pouco. Dois números com datas diferentes contam uma história. Marca no calendário uma revisão para daqui a *seis meses* e faz as mesmas contas.
-
-A Marta fez isso. Guardou os 120 € todos os meses e continuou a pagar os 180 € do crédito, que tem uma taxa de 8% ao ano. Uma linha sobe, a outra desce.
-
-#figura(fig.marta-seis-meses, nota: [Exemplo ilustrativo. Ao fim de 6 meses: 3 420 − 3 273 = 147 €])
-
-Em seis meses passou de −1 500 € para *147 €*. Não recebeu nenhum aumento nem teve sorte. Fez a mesma coisa seis vezes.
-
-#regra[Mede de seis em seis meses, da mesma maneira. Escreve o resultado ao lado do anterior.]
 
 #hoje(
   [Descarrega os movimentos dos últimos três meses.],
+  [Cancela uma subscrição que já não usas.],
   [Pede o mapa de responsabilidades de crédito.],
-  [Calcula o teu saldo, já com as despesas anuais divididas por doze.],
-  [Calcula o teu património líquido e escreve a data ao lado.],
-  [Escolhe um objetivo. Só um, com valor e data.],
-)
-
-#folha(
-  [A tua folha],
-  columns: (1.2fr, 0.8fr, 1.2fr, 0.8fr),
-  ([Este mês], [Euros], [Ao todo], [Euros]),
-  ([Recebo], linha, [Contas e depósitos], linha),
-  ([Casa e contas], linha, [Investimentos], linha),
-  ([Comida, transportes, saúde], linha, [Outros bens], linha),
-  ([Prestações], linha, [*Tenho*], linha),
-  ([Lazer e compras], linha, [Cartões e crédito pessoal], linha),
-  ([Despesas anuais ÷ 12], linha, [Casa e carro, o que falta pagar], linha),
-  ([*Saldo*], linha, [*Património líquido*], linha),
+  [Calcula o que te sobra num mês normal.],
+  [Escreve o teu património líquido e a data.],
 )

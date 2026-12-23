@@ -1,38 +1,52 @@
 #import "../draw.typ": *
 
-// The share of the gain that counts for tax drops with time.
-#let exclusao = canvas(182pt, {
-  let x0 = 34pt
-  let base = 138pt
-  let k = 120pt / 100
-  let kx = (column-width - x0 - 2pt) / 10
-  let steps = ((0, 2, 100, [28%]), (2, 5, 90, [25,2%]), (5, 8, 80, [22,4%]), (8, 10, 70, [19,6%]))
-  for (a, b, v, r) in steps {
-    bx(x0 + a * kx, base - v * k, (b - a) * kx, v * k)
-    if v < 100 { bx(x0 + a * kx, base - 100 * k, (b - a) * kx, (100 - v) * k, fill: hatch) }
-    lbl(x0 + (a + b) / 2 * kx, base - v * k / 2 - 6pt, [#v%])
-    lbl(x0 + (a + b) / 2 * kx, base - v * k / 2 + 8pt, r, fill: red)
+// The income tax year, from January to August.
+#let calendario-irs = canvas(142pt, {
+  let x0 = 6pt
+  let y = 64pt
+  let m = (column-width - 12pt) / 8
+  ln((x0, y), (x0 + 8 * m, y), stroke: 1pt + ink)
+  for (i, n) in ("Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago").enumerate() {
+    ln((x0 + i * m, y - 3pt), (x0 + i * m, y + 3pt), stroke: 0.8pt + ink)
+    lbl(x0 + (i + 0.5) * m, y + 13pt, n)
   }
-  for (y, l) in ((2, [2]), (5, [5]), (8, [8])) { lbl(x0 + y * kx, base + 5pt, l, at: center + top) }
-  lbl(x0 - 6pt, base - 100 * k, [100%], at: right + horizon)
-  lbl(x0 - 6pt, base, [0], at: right + horizon)
-  lbl(x0 + 5 * kx, base + 19pt, [Anos com o investimento], at: center + top)
-  lbl(x0 + 5 * kx, base + 32pt, [A vermelho, a taxa que pagas no fim], at: center + top, fill: red)
-})
-
-// Half a percent each way on 2 000 euros.
-#let cambio = canvas(94pt, {
-  let w = column-width
-  let bw = 60pt
-  for (i, (a, b)) in (([2 000,00 €], [tens]), ([1 990,00 €], [investes]), ([1 980,05 €], [voltas a ter])).enumerate() {
-    let x = i * (w - bw) / 2
-    bx(x, 30pt, bw, 40pt)
-    lbl(x + bw / 2, 44pt, a)
-    lbl(x + bw / 2, 58pt, b, size: 8.6pt)
-    if i < 2 {
-      arr((x + bw + 2pt, 50pt), (x + (w - bw) / 2 - 2pt, 50pt), stroke: 0.8pt + red)
-      lbl(x + bw + ((w - bw) / 2 - bw) / 2, 24pt, ([−0,5%\ €→\$], [−0,5%\ \$→€]).at(i), at: center + bottom, fill: red, size: 8.6pt)
+  ln((x0 + 8 * m, y - 3pt), (x0 + 8 * m, y + 3pt), stroke: 0.8pt + ink)
+  bx(x0 + 3 * m, y - 9pt, 3 * m, 18pt, fill: hatch)
+  lbl(x0 + 4.5 * m, y - 15pt, [entregas a declaração\ 1 de abril a 30 de junho], at: center + bottom, fill: green)
+  let mark(at-m, body, up: true, a: center) = {
+    dot(x0 + at-m * m, y, fill: ink, r: 2.4pt)
+    if up {
+      ln((x0 + at-m * m, y - 3pt), (x0 + at-m * m, y - 34pt), stroke: thin)
+      lbl(x0 + at-m * m, y - 36pt, body, at: a + bottom)
+    } else {
+      ln((x0 + at-m * m, y + 22pt), (x0 + at-m * m, y + 40pt), stroke: thin)
+      lbl(x0 + at-m * m, y + 43pt, body, at: a + top)
     }
   }
-  lbl(w / 2, 80pt, [Perdeste 19,95 € sem o investimento mexer], at: center + top, fill: red)
+  mark(2, [validas\ faturas], up: true)
+  mark(3, [reclamas\ deduções], up: false)
+  mark(7, [vês a\ conta final], up: false)
+  mark(8, [pagas ou\ recebes], up: true, a: right)
+})
+
+// 42 000 and 12 880 euros gross. 2026 brackets, no children, 250 euros of general expenses each.
+#let junto-separado = barras((
+  ([Cada um por si], 8431.50, hatch-red, [8 432 €]),
+  ([Os dois juntos], 7359.08, hatch-red, [7 359 €]),
+), lw: 86pt)
+
+// The ceiling on deductions by taxable income, 2026.
+#let teto = canvas(168pt, {
+  let x0 = 38pt
+  let base = 134pt
+  let x(v) = x0 + v * 1pt * (column-width - x0 - 12pt).pt() / 90000
+  let y(v) = base - v * 1pt * 112 / 2700
+  area(((x(8342), y(2500)), (x(80000), y(1000)), (x(90000), y(1000)), (x(90000), base), (x(8342), base)), fill: hatch)
+  poly(((x(8342), y(2500)), (x(80000), y(1000)), (x(90000), y(1000))), stroke: green-line)
+  ln((x(8342), y(2700)), (x(8342), base), stroke: dash)
+  dot(x(37380), y(1892.15))
+  lbl(x(37380) + 5pt, y(1892) - 4pt, [37 380 €: até 1 892 €], at: left + bottom, fill: green)
+  lbl(x(8342) - 3pt, y(1300), [sem\ teto], at: right + horizon, size: 8.8pt)
+  y-axis(x0, y(2700), base, ys: ((y(0), [0]), (y(1000), [1 000]), (y(2500), [2 500])))
+  x-axis(x0, x(90000), base, xs: ((x(8342), [8 342]), (x(40000), [40 000]), (x(80000), [80 000])), title: [Rendimento coletável por ano])
 })

@@ -1,18 +1,18 @@
 #import "../draw.typ": *
 
-// Marta's month: income at the top, each cost takes a step down.
-#let marta-mes = canvas(198pt, {
+// Inês's month: income at the top, each cost takes a step down.
+#let ines-mes = canvas(198pt, {
   let x0 = 34pt
   let base = 168pt
-  let k = 150pt / 1580
+  let k = 150pt / 1414
   let w = 25pt
   let steps = (
-    (0, 1580, [Recebe], ink),
-    (930, 650, [Casa], red),
-    (550, 380, [Comer,\ andar], red),
-    (370, 180, [Crédito], red),
-    (200, 170, [Lazer], red),
-    (120, 80, [Anuais], red),
+    (0, 1414, [Recebe], ink),
+    (939, 475, [Casa], red),
+    (569, 370, [Comer,\ andar], red),
+    (389, 180, [Crédito], red),
+    (189, 200, [Lazer], red),
+    (120, 69, [Anuais], red),
     (0, 120, [Sobra], ink),
   )
   ln((x0 - 5pt, base), (column-width, base), stroke: 0.8pt + ink)
@@ -32,7 +32,7 @@
 })
 
 // What she has against what she owes.
-#let marta-patrimonio = canvas(102pt, {
+#let ines-patrimonio = canvas(102pt, {
   let x0 = 34pt
   let k = (column-width - x0 - 4pt) / 4200
   lbl(x0 - 7pt, 20pt, [Tem], at: right + horizon)
@@ -47,27 +47,9 @@
   lbl(x0 + 3450 * k, 88pt, [faltam 1 500 €], at: center + top, fill: red)
 })
 
-// Eight equal steps towards the new computer.
-#let marta-computador = canvas(112pt, {
-  let x0 = 34pt
-  let base = 84pt
-  let w = (column-width - x0) / 8
-  for i in range(8) {
-    let h = (i + 1) * 8pt
-    bx(x0 + i * w, base - h, w, h)
-    bx(x0 + i * w, base - h, w, 8pt, fill: hatch)
-    lbl(x0 + (i + 0.5) * w, base + 5pt, str(i + 1), at: center + top)
-  }
-  ln((x0 - 4pt, base - 64pt), (x0 + 8 * w, base - 64pt), stroke: green-dash)
-  lbl(x0 - 7pt, base - 64pt, [480 €], at: right + horizon, fill: green)
-  lbl(x0 - 7pt, base, [0], at: right + horizon)
-  lbl(x0 + 0.5 * w, base - 13pt, [+60], at: center + bottom, fill: green)
-  lbl(x0 + 4 * w, base + 19pt, [Meses a guardar], at: center + top)
-})
-
 // Six months later: savings grow by 120 a month, the 8% loan shrinks by its
 // 180 instalment, and the two lines cross in the sixth month.
-#let marta-seis-meses = canvas(164pt, {
+#let ines-seis-meses = canvas(164pt, {
   let x0 = 40pt
   let base = 130pt
   let kx = (column-width - x0 - 10pt) / 6
@@ -86,4 +68,18 @@
   lbl(cross.at(0) - 6pt, y(3620), [passa a zero], at: center + bottom, fill: green)
   y-axis(x0, base - 114pt, base, ys: ((y(2000), [2 000]), (y(2700), [2 700]), (y(4200), [4 200])))
   x-axis(x0, x0 + 6 * kx, base, xs: range(7).map(m => (x0 + m * kx, str(m))), title: [Meses])
+})
+
+// What the next free euro should do.
+#let escada-prioridades = canvas(204pt, {
+  let base = 196pt
+  let steps = ([Pagar o que tem data], [Tratar atrasos], [Primeira reserva], [Dívida cara], [Reserva completa], [Investir])
+  let h = 31pt
+  for (i, s) in steps.enumerate() {
+    let x = i * 22pt
+    let y = base - (i + 1) * h
+    bx(x, y, column-width - x, h, fill: if i == 5 { hatch } else { none })
+    lbl(x + 9pt, y + h / 2, box(fill: paper, outset: 2.5pt, text(size: 12pt, fill: green, str(i + 1))), at: left + horizon)
+    lbl(x + 24pt, y + h / 2, if i == 5 { box(fill: paper, outset: 3pt, s) } else { s }, at: left + horizon, size: 10pt)
+  }
 })

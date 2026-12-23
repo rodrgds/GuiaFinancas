@@ -1,113 +1,107 @@
 #import "../components.typ": *
 #import "../figs/03.typ" as fig
 
-#chapter([Como criar uma], [reserva], [antes de precisares dela], part: [Parte I · Organizar], numero: 3, resumo: [Quanto guardar para imprevistos, como lá chegar e onde pôr esse dinheiro.])
+#chapter([Como criar uma], [reserva], [antes de precisares dela], part: "Parte I · Organizar", numero: 3, id: "reserva", resumo: [Quantos meses guardar, onde pôr o dinheiro a render e como não o deixar preso.])
+#ficha(vale: [72 € líquidos em 4 000 €], demora: [20 minutos], onde: [CTT, banco ou AforroNet])
 
-#abertura("U")[ma avaria no carro, uma consulta cara ou um mês sem trabalho chegam quase sempre sem aviso. Sem dinheiro de lado, a saída rápida costuma ser o cartão de crédito ou um empréstimo caro. O imprevisto passa, mas a prestação fica.]
+#abertura("U")[ma avaria no carro, um dentista caro ou um despedimento chegam sem marcar hora. Sem dinheiro de lado, acabas no cartão de crédito. A *reserva de emergência* existe para pagares o golpe sem pedir dinheiro emprestado.]
 
-Uma reserva quebra este ciclo. Só tens de decidir três coisas: para que serve, de quanto precisas e onde a guardas.
+As despesas anuais já têm lugar no #cap("orcamento"). Aqui entra só o que é necessário e sem data, numa almofada construída com poupança regular @todoscontam-poupar.
 
-== O que conta como imprevisto
+== Quantos meses tens de guardar
 
-A *reserva de emergência* paga despesas necessárias cuja data ou valor não consegues prever. Serve para atravessar um aperto sem recorrer a dívida. O portal Todos Contam recomenda uma poupança regular para formar esta almofada para imprevistos @todoscontam-poupar.
-
-O erro mais comum é chamar imprevisto a contas que voltam todos os anos. O seguro do carro, o IUC, as propinas ou a revisão anual já têm data. Esses gastos pertencem ao orçamento do mês, divididos por doze. A reserva fica para o que não estava no calendário.
-
-#figura(fig.conhecida-ou-imprevista, flutua: top, nota: [Uma pergunta simples separa o que entra no orçamento do que fica para a reserva.])
-
-Antes de começares a juntar, escreve em duas linhas quando podes mexer na reserva. Uma regra clara evita que umas férias baratas se disfarcem de urgência. Se tiveres de a usar, não há culpa: era para isso que lá estava. Põe apenas a reposição no orçamento do mês seguinte.
-
-#regra[A reserva paga o que é necessário e imprevisível. Se já sabias que a despesa vinha aí, é do orçamento, não da reserva.]
-
-== Calcula o teu alvo
-
-Para saberes quanto precisas, soma só as despesas essenciais que terias de manter com menos rendimento:
-
-- casa, água, luz e comunicações básicas;
-- comida e transportes indispensáveis;
-- saúde e seguros essenciais;
-- prestações mínimas de créditos.
-
-Jantares fora e viagens ficam de fora. Num aperto, essas linhas baixam depressa.
-
-Multiplicar esse total por três ou seis meses é uma referência prática, não uma lei. Dois salários estáveis podem permitir começar por três meses. Rendimento irregular, pessoas a cargo ou uma procura de emprego mais demorada pedem um alvo maior. Se tens dívidas caras, cria uma primeira reserva pequena, ataca depois a dívida mais cara e só a seguir completa a reserva.
+Não guardes o salário inteiro. Soma só o essencial num mês de aperto: casa e contas básicas, comida, transportes, saúde e prestações mínimas.
 
 #conta([alvo = despesas essenciais × meses], caixa: true)
 
-A Inês vive sozinha e depende de um só salário. As despesas essenciais somam 1 150 € por mês. Escolhe quatro meses: 1 150 × 4 = 4 600 €.
-
-Como já guardou 1 150 €, faltam 3 450 €. Programa uma transferência automática de 230 € no dia do salário e atinge o alvo em 15 meses (3 450 ÷ 230). A conta ignora juros de propósito, para não depender de taxas que mudam.
-
-#figura(fig.ines-escada, nota: [Exemplo ilustrativo. 1 150 € iniciais + 15 × 230 € = 4 600 €])
-
-Se o valor final te assustar, começa pelo primeiro marco: um mês de despesas essenciais. Um mês de fôlego já resolve muitos sustos pequenos.
-
-#regra[Multiplica as despesas essenciais pelos meses de que precisas. Começa pelo primeiro mês e automatiza o reforço no dia em que recebes.]
-
-== Escolhe onde a guardar
-
-A reserva não serve para enriquecer. Serve para estar lá inteira quando precisas dela. Compara os produtos por esta ordem: segurança, *liquidez* (rapidez a transformar em dinheiro na conta sem perder capital), custos e só no fim a taxa.
+O número de meses depende da estabilidade do teu rendimento. Em Portugal, o subsídio de desemprego demora a cair, tem teto de 1 342,83 € por mês (em 2026) e nunca passa de 75% do líquido de referência @ss-desemprego (#cap("apoios")).
 
 #tabela(
-  columns: (auto, 1fr, 1fr),
-  align: (left, left, left),
-  ([Opção], [Acesso], [Confirma]),
-  ([Conta à ordem], [Imediato], [Comissões e conta separada]),
-  ([Depósito a prazo], [Conforme contrato], [Resgate e perda de juros]),
-  ([Aforro Série F], [Após 3 meses], [Taxa, prazo e dias no IBAN]),
+  columns: (1fr, auto),
+  align: (left, right),
+  nota: [Referência prática. Sobe o alvo se tens pessoas a cargo.],
+  ([A tua situação], [Alvo]),
+  ([Contrato sem termo, dois salários], [3 meses]),
+  ([Um só salário ou filhos a cargo], [4 a 6 meses]),
+  ([Recibos verdes ou renda instável], [6 ou mais]),
 )
 
-Uma segunda conta à ordem sem comissões dá acesso imediato, mas rende pouco ou nada. Um *depósito a prazo* pode pagar juro, mas lê as regras de saída: alguns não permitem levantar antes do fim e outros cortam os juros corridos.
+A Inês tem 25 anos, vive no Porto e depende de um salário. Os essenciais somam 1 025 € por mês (com a prestação do mestrado). Escolheu quatro meses: 4 100 €.
 
-Os *Certificados de Aforro Série F* têm capital garantido pelo Estado e taxa variável com teto de 2,50% na taxa base, além de prémios de permanência @igcp-serie-f. Em dezembro de 2026, a taxa bruta para novas subscrições é de 2,500% @igcp-taxas-dezembro. O mínimo é de 10 € por subscrição e 100 € por conta, com resgate só após o primeiro trimestre @igcp-serie-f.
+Como já tem 2 700 € no banco, faltam 1 400 €. A transferir 120 € no dia do salário, junta 1 440 € num ano e chega a 4 140 € ao fim de doze meses.
 
-Por causa dessa espera, não metas lá toda a reserva. Deixa uma parte na conta para uma urgência amanhã.
+#figura(fig.ines-escada, flutua: top, nota: [Exemplo ilustrativo. 2 700 € iniciais + 12 × 120 € = 4 140 €, acima dos 4 100 € de alvo.])
 
-*Capital garantido* não significa acesso imediato. Também não garante poder de compra, porque a *inflação* (a subida geral dos preços) reduz o que o dinheiro compra. Ainda assim, na reserva, a segurança manda mais do que o juro.
+#regra[Calcula o alvo pelos gastos essenciais, não pelo salário. Se assustar, fecha primeiro um mês e automatiza o resto.]
 
-#regra[Na reserva, escolhe primeiro segurança, acesso e custos baixos. A taxa de juro vem só em quarto lugar.]
+== Onde pôr a reserva a render
 
-== Confirma o que está protegido
+A reserva existe para estar inteira quando precisas dela, com *liquidez* (acesso rápido ao dinheiro sem perder capital).
 
-Em regra, o Fundo de Garantia de Depósitos protege os depósitos elegíveis até 100 000 € por depositante e por instituição @bportugal-garantia.
+Deixa um mês à ordem sem comissões (#cap("banco")) para uma urgência amanhã. O resto pode render sem risco. Em outubro de 2026, os novos depósitos a prazo pagavam em média 2,00% brutos @rankia-depositos-out2026; confirma sempre se permitem resgate antecipado.
 
-Repara nos dois limites: por pessoa e por banco. Quem tem 150 000 € no mesmo banco fica com 100 000 € cobertos e 50 000 € de fora. Se dividir o dinheiro em 75 000 € num banco e 75 000 € noutro, fica tudo dentro do limite.
+Os *Certificados de Aforro Série F* têm capital garantido pelo Estado e taxa bruta de 2,500% em dezembro de 2026 @igcp-taxas-dezembro. Esse é o teto da taxa base, mas somam-se prémios de permanência a partir do 2.º ano @igcp-serie-f.
 
-#figura(fig.garantia, nota: [Exemplo ilustrativo. 100 000 € de limite por pessoa e por banco.])
+Em Portugal, os juros pagam 28% de IRS retido na fonte @at-cirs-71. Assim, 2,500% brutos dão 1,80% líquidos. Em 4 000 € num ano, recebes 0 € à ordem, 58 € num depósito a 2,00% e 72 € nos Certificados de Aforro.
 
-Confirma sempre em que banco fica o depósito e que sistema de garantia se aplica. E não mistures produtos: a garantia de depósitos não cobre ações, obrigações nem fundos @bportugal-garantia. Esses produtos oscilam e não são sítio para a reserva.
+#figura(fig.rende, flutua: top, nota: [Exemplo ilustrativo: 4 000 € num ano após 28% de IRS (depósito médio de 2,00% em out. 2026; Série F a 2,500% em dez. 2026).])
 
-#regra[Confirma a garantia e as regras de levantamento antes de escolheres onde guardar a reserva. Depósitos não são investimentos.]
+#soca[Os Certificados de Aforro são dívida pública portuguesa com capital garantido pelo Estado @igcp-serie-f. Rendem o mesmo a quem põe 100 € e a quem põe 50 000 €, coisa que o teu banco não faz. Os livros traduzidos nem os mencionam.]
 
-#folha-coluna(
-  [A tua reserva],
-  columns: (1.4fr, 0.8fr),
-  ([Conta], [Euros]),
-  ([Casa e contas básicas], linha),
-  ([Comida e transportes], linha),
-  ([Saúde e seguros], linha),
-  ([Prestações mínimas], linha),
-  ([*Um mês de essenciais*], linha),
-  ([× meses que escolhi], linha),
-  ([*= O meu alvo*], linha),
-  ([− O que já tenho], linha),
-  ([÷ meses até lá chegar], linha),
-  ([*= Transferência mensal*], linha),
+== O truque dos três meses nos Certificados
+
+A Série F tem uma regra: cada subscrição fica presa três meses, até ao primeiro vencimento de juros @igcp-serie-f. Depois disso podes resgatar tudo ou parte, e o dinheiro cai no IBAN até ao 7.º dia @igcp-serie-f.
+
+Para não ficares preso, cria uma escada. A Inês deixou 1 025 € à ordem e pôs os outros 1 675 € em três fatias mensais (550 €, 550 € e 575 €). A partir do 4.º mês tem sempre uma parte livre e reforça 120 € por mês (o mínimo é 10 €) @igcp-serie-f.
+
+#passos(
+  [Abre a conta Aforro nos CTT, num Espaço Cidadão ou pelo BiG, com Cartão de Cidadão, NIF e comprovativo de IBAN @igcp-serie-f.],
+  [Pede logo acesso ao AforroNet para fazer reforços online em cinco minutos, pagos por DUC @igcp-serie-f.],
 )
 
-#folha-coluna(
-  [As tuas regras],
-  columns: (1fr,),
-  ([Só mexo na reserva para],),
-  (linha,),
-  (linha,),
-  (linha,),
+#ecra(
+  "igcp.jpg",
+  site: "igcp.pt",
+  data: [23 de dezembro de 2026],
+  marcas: ((49mm, 10mm), (25mm, 43mm)),
+  chaves: (
+    [Acesso ao AforroNet, para reforços e resgates online.],
+    [Ficha técnica oficial da Série F com taxas, limites e prazos.],
+  ),
+)
+
+#dica([Tira a reserva da conta à ordem], vale: [72 € líquidos por ano], euros: 72, demora: [20 min])[Por cada 4 000 € parados a 0%, perdes 72 € líquidos por ano face à Série F a 2,500% (dezembro de 2026) @igcp-taxas-dezembro. Abre conta nos CTT ou Espaço Cidadão e reforça online no AforroNet.]
+
+== Contas remuneradas: o que confirmar
+
+Várias plataformas digitais pagam juros sobre saldo parado. Em dezembro de 2026, a Lightyear anunciava 2,55% em poupanças @lightyear-pricing-reg. A Trade Republic pagava taxa variável do BCE com IBAN português (PT50) e retenção automática de 28%, via sucursal aberta em julho de 2026 @traderepublic-sucursal-pt @traderepublic-ficha-pt. A Trading 212 pagava juros diários em euros até 100 000 € @trading212-interest-transfer.
+
+Antes de pores lá a reserva, confirma três coisas:
+
+- *Quem garante:* um depósito bancário difere de um fundo de mercado monetário (na app aparece como *QMMF*), que é um investimento.
+- *Retém IRS cá?* Sem retenção, declaras juros e IBAN estrangeiro no Quadro 11 do Anexo J @at-estrangeiro (#cap("impostos")).
+- *Prazo de volta:* confirma se o dinheiro cai na tua conta no próprio dia.
+
+#regra[Na reserva, pergunta primeiro quem garante o dinheiro e em quantos dias volta. A taxa de juro vem só depois.]
+
+== O que está mesmo garantido
+
+Em regra, o *Fundo de Garantia de Depósitos* protege depósitos elegíveis até 100 000 € por pessoa e por banco @bportugal-garantia. Quem deixa 150 000 € no mesmo banco fica com 50 000 € de fora; divididos por dois bancos (75 000 € em cada um), ficam todos cobertos.
+
+#figura(fig.garantia, flutua: top, nota: [Exemplo ilustrativo. 100 000 € de limite por pessoa e por banco.])
+
+Esta garantia não cobre ações, obrigações nem fundos @bportugal-garantia. Também não trava a *inflação* (subida geral dos preços), mas a reserva serve para te segurar amanhã, não para ganhar à bolsa.
+
+#regra[Nunca metas a reserva em ações ou fundos que oscilam. Se o mercado cair no dia em que perdes o emprego, vendes com prejuízo.]
+
+#perguntas(
+  ([Junto a reserva antes de pagar dívidas caras?], [Fecha primeiro um mês de essenciais, ataca as dívidas caras (#cap("credito")) e só depois completa a reserva. No #cap("antes"), a Inês compara as duas ordens e poupa 113 €.]),
 )
 
 #hoje(
   [Soma um mês das tuas despesas essenciais.],
-  [Escreve quando podes mexer na reserva.],
-  [Define o primeiro marco e a data alvo.],
-  [Programa uma transferência no dia do salário.],
-  [Confirma comissões, garantia e prazo de resgate.],
+  [Deixa um mês à ordem sem comissões.],
+  [Abre conta Aforro nos CTT ou Espaço Cidadão.],
+  [Divide a primeira entrada por três meses.],
+  [Programa o reforço no dia do salário.],
 )

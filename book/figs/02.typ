@@ -1,16 +1,16 @@
 #import "../draw.typ": *
 
-// Where each of Rui's 1 620 euros goes.
-#let rui-plano = canvas(214pt, {
+// Where each of the couple's 2 900 euros goes.
+#let casal-plano = canvas(214pt, {
   let parts = (
-    (770, [Casa e contas], none),
-    (340, [Comida, luz, transportes], none),
-    (65, [Despesas anuais], hatch-ink),
-    (150, [Reserva e objetivo], hatch-ink),
-    (240, [Escolhas], none),
-    (55, [Margem], hatch),
+    (1040, [Renda e contas], none),
+    (780, [Comida, saúde, transportes], none),
+    (120, [Despesas anuais], hatch-ink),
+    (500, [Entrada da casa], hatch-ink),
+    (380, [Escolhas], none),
+    (80, [Margem], hatch),
   )
-  let k = 206pt / 1620
+  let k = 206pt / 2900
   let y = 4pt
   for (v, name, f) in parts {
     let h = v * k
@@ -23,26 +23,23 @@
   }
 })
 
-// Three small slips against the margin that was meant to absorb them.
-#let rui-desvio = canvas(98pt, {
-  let x0 = 48pt
-  let k = 2.6pt
-  lbl(x0 - 7pt, 16pt, [Margem], at: right + horizon)
-  bx(x0, 5pt, 55 * k, 22pt)
-  lbl(x0 + 27.5 * k, 16pt, [55 €])
-  lbl(x0 - 7pt, 54pt, [A mais], at: right + horizon, fill: red)
-  let x = x0
-  for (v, name) in ((10, [Casa]), (25, [Comida]), (30, [Escolhas])) {
-    bx(x, 43pt, v * k, 22pt)
-    // The last slip runs past the margin, so its label stays on the near side.
-    let mid = x + if v == 30 { 10 } else { v / 2 } * k
-    lbl(mid, 54pt, [+#v], fill: red)
-    lbl(mid, 69pt, name, at: center + top, size: 8.8pt)
-    x += v * k
-  }
-  bx(x0 + 55 * k, 43pt, 10 * k, 22pt, fill: hatch-red)
-  ln((x0 + 55 * k, 0pt), (x0 + 55 * k, 84pt), stroke: red-dash)
-  lbl(x0 + 55 * k, 86pt, [faltam 10 €], at: center + top, fill: red)
+// One salary account feeds two others on the day the money comes in.
+#let tres-contas = canvas(172pt, {
+  let w = column-width
+  let bw = 106pt
+  bx(w / 2 - 66pt, 2pt, 132pt, 36pt)
+  lbl(w / 2, 20pt, [*Conta do ordenado*\ renda, luz, prestações])
+  bx(2pt, 104pt, bw, 50pt)
+  lbl(2pt + bw / 2, 129pt, [*Dia a dia*\ comida, passe, cafés\ um cartão só para isto], size: 8.8pt)
+  bx(w - bw - 2pt, 104pt, bw, 50pt, fill: hatch)
+  bx(w - bw + 4pt, 109pt, bw - 12pt, 40pt, fill: paper, stroke: none)
+  lbl(w - 2pt - bw / 2, 129pt, [*Guardar*\ anuais, reserva,\ objetivo], fill: green, size: 8.8pt)
+  arr((w / 2 - 34pt, 38pt), (2pt + bw / 2, 103pt))
+  arr((w / 2 + 34pt, 38pt), (w - 2pt - bw / 2, 103pt), stroke: 0.8pt + green)
+  lbl(60pt, 66pt, [780 + 380 €], at: right + horizon)
+  lbl(w - 60pt, 66pt, [120 + 500 €], at: left + horizon, fill: green)
+  lbl(w / 2, 84pt, [no dia em que\ o ordenado entra], size: 8.8pt)
+  lbl(w / 2, 160pt, [Quando a segunda conta chega a zero, o mês acabou.], at: center + top)
 })
 
 // The same 360 euros: one hit in December or thirty a month.
